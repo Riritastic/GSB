@@ -1,2 +1,7 @@
 # GSB
-Proyecto en relación a old school runescape con el proposito de recopilar datos historicos, analizarlos mediante metodología de asociación para determinar la relación entre items del juego, sus precios, subidas y bajadas.
+
+Proyecto en relación con Old School RuneScape para recopilar datos históricos y analizarlos mediante reglas de asociación, con el fin de explorar relaciones entre los objetos del juego y las subidas y bajadas de sus precios.
+
+## Documentación
+
+- [Preparación de datos](Docs/preparacion_datos.md): fuente, agregación diaria, tratamiento de datos ausentes y diseño inicial de las transacciones.
