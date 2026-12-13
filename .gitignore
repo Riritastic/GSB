@@ -6,4 +6,4 @@
 .ipynb_checkpoints/
 __pycache__/
 .venv/
-/Data/Processed/daily/
+/Data/Processed/.duckdb_tmp/

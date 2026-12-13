@@ -107,7 +107,7 @@ La variación se calculará solo si ambos días tienen un precio de referencia o
 
 ## Archivos derivados propuestos
 
-1. **`Data/Processed/daily/`** (un archivo Parquet por año, `anio=YYYY/`, para mantener cada archivo bajo el límite de 100 MB de GitHub): formato largo, una fila por `itemId` y fecha, con una grilla continua de días desde la primera observación de cada objeto. Incluirá fecha, identificador/nombre, precios diarios por lado, volúmenes, precio compuesto, spread, variación porcentual e indicadores de observación/imputación.
+1. **`Data/Processed/daily/`** (particionado por año y mes: `anio=YYYY/mes=MM/`): formato largo, una fila por `itemId` y fecha, con una grilla continua de días desde la primera observación de cada objeto. Incluirá fecha, identificador/nombre, precios diarios por lado, volúmenes, precio compuesto, spread, variación porcentual e indicadores de observación/imputación.
 2. **`Data/Processed/transactions/`**: formato largo, una fila por fecha y etiqueta (`date`, `itemId`, `token`), o una representación equivalente que permita reconstruir cada cesta diaria.
 
 La tabla diaria será la salida reproducible de la transformación; la tabla de transacciones será la entrada específica al algoritmo de reglas. Al generar los archivos se documentarán la versión del dataset, los meses incluidos, los umbrales elegidos y las reglas de limpieza aplicadas.
