@@ -7,11 +7,10 @@ Proyecto en relación con Old School RuneScape para recopilar datos históricos 
 - [Preparación de datos](Docs/preparacion_datos.md): fuente, agregación diaria, tratamiento de datos ausentes y diseño inicial de las transacciones.
 - [Decisión de universo y umbrales](Docs/decision_universo_y_umbral.md): criterios y evidencia exploratoria para seleccionar objetos y etiquetar movimientos diarios.
 - [Guía para reproducir resultados](Docs/reproducir_resultados.md): entorno, orden de ejecución, artefactos y criterios de interpretación.
-- [Reproducción de resultados](Docs/reproducir_resultados.md): entorno, orden de ejecución, artefactos y cautelas del experimento.
 
 ## Resultados actuales
 
-El análisis usa 400 objetos comerciables y compara dos representaciones de movimientos diarios: cambios absolutos de ±3 % (A) y cuantiles por objeto con mínimo absoluto de ±0,5 % (B). El Notebook 04 produjo 7–1.188 reglas según configuración; la selección automática actual genera 1.188 reglas para B con soporte 0,02 y confianza 0,50. Esta sugerencia requiere revisión de interpretabilidad y redundancia antes de considerarse definitiva.
+El análisis usa 400 objetos comerciables. Se eligió A/S2 (cambios absolutos de ±3 %, soporte 0,02, confianza 0,50): 166 reglas, soporte mediano 2,62 %, confianza mediana 0,678 y lift mediano 11,25. La selección prioriza un conjunto más manejable que las 1.188 reglas de B/S2; sus reglas siguen sujetas a revisión de redundancia y se interpretan como co-movimientos, no causalidad.
 
 ## Entorno de notebooks
 
@@ -24,7 +23,3 @@ py -3.14 -m venv .venv
 ```
 
 En VS Code, seleccionar `.venv\Scripts\python.exe` como intérprete y kernel de los notebooks. `.venv/` está excluido de Git. `requirements.txt` describe las dependencias directas; `requirements-lock.txt` registra las versiones usadas para reproducir los resultados actuales.
-
-## Resultados principales
-
-Se procesaron 8.235.725 filas objeto-día para 4.539 objetos, entre 2021-03-08 y 2026-10-17. El experimento compara movimientos A (±3 %) y B (cuantiles por objeto Q90/Q10, mínimo ±0,5 %). La sugerencia automática actual es B con soporte 0,02 y confianza 0,50, que produce 1.188 reglas; su interpretabilidad y el tamaño de la lista aún deben revisarse antes de declarar una selección final. La [guía de reproducción](Docs/reproducir_resultados.md) contiene la tabla comparativa y las cautelas metodológicas.

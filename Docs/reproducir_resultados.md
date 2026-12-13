@@ -65,7 +65,9 @@ Resultados de la corrida guardada:
 | B, estricta (0,05/0,60) | 101 | 6,27 % | 0,719 | 7,39 | 100 % |
 | B, amplia (0,02/0,50) | 1.188 | 2,32 % | 0,833 | 8,40 | 100 % |
 
-La sugerencia automática es B amplia, pero **aún no debe presentarse como selección final**: produce 1.188 reglas y el orden automático favorece la cantidad cuando la estabilidad empata. Se usó una permutación aleatoria por cada combinación de configuración y umbrales; ninguna produjo reglas. Esto es una comprobación exploratoria, no evidencia estadística definitiva. Revisar redundancia entre partes del mismo conjunto y justificar manualmente una cantidad interpretable de reglas. Las asociaciones reflejan co-movimiento histórico; no implican causalidad.
+La selección final del equipo es **A amplia (S2)**: 166 reglas, soporte mediano 2,62 %, confianza mediana 0,678 y lift mediano 11,25. Se prefiere a B/S2, que genera 1.188 reglas, aunque B/S2 obtiene mayor confianza mediana (0,833). La decisión prioriza un conjunto más manejable, con mayor soporte y lift medianos en esta corrida; la menor confianza de A/S2 es un tradeoff que debe explicarse.
+
+Como ejemplos del archivo final: `Primordial crystal:sube → Primordial boots:sube` (soporte 2,32 %, confianza 0,887, lift 30,95; 47 días) y `Armadyl chestplate:baja → Armadyl chainskirt:baja` (2,22 %, 0,849, 26,85; 45 días). Son relaciones entre objetos relacionados y no demuestran causalidad. En la comparación, ninguna permutación aleatoria produjo reglas, pero solo se ejecutó una por combinación. La validación temporal muestra lift > 1 para el top 50 de entrenamiento, no para todas las reglas. Presentar ambas comprobaciones con ese alcance.
 
 ## 6. Criterios para guardar y entregar
 
