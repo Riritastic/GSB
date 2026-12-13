@@ -5,6 +5,7 @@ Proyecto en relación con Old School RuneScape para recopilar datos históricos 
 ## Documentación
 
 - [Preparación de datos](Docs/preparacion_datos.md): fuente, agregación diaria, tratamiento de datos ausentes y diseño inicial de las transacciones.
+- [Decisión de universo y umbrales](Docs/decision_universo_y_umbral.md): criterios y evidencia exploratoria para seleccionar objetos y etiquetar movimientos diarios.
 
 ## Entorno de notebooks
 
