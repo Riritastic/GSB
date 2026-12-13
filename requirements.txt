@@ -4,6 +4,7 @@ numpy
 matplotlib
 pyarrow
 jupyterlab
+ipykernel
 kagglehub
 
 mlxtend

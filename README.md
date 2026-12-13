@@ -5,3 +5,14 @@ Proyecto en relación con Old School RuneScape para recopilar datos históricos 
 ## Documentación
 
 - [Preparación de datos](Docs/preparacion_datos.md): fuente, agregación diaria, tratamiento de datos ausentes y diseño inicial de las transacciones.
+
+## Entorno de notebooks
+
+Crear el entorno local e instalar las dependencias desde la raíz del repositorio:
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python -m pip install -r requirements.txt
+```
+
+En VS Code, seleccionar `.venv\Scripts\python.exe` como intérprete y kernel de los notebooks. `.venv/` está excluido de Git.
