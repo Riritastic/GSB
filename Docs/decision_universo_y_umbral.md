@@ -75,6 +75,8 @@ El Notebook 04 comparará A y B usando, para cada configuración:
 
 La elección final no se hará por una sola métrica: se revisarán soporte, confianza, lift, número de reglas, prevalencia de los elementos y estabilidad temporal. La mayor parte de las reglas debe tener respaldo suficiente y ser comprensible para el público de la aplicación.
 
-## Validación pendiente
+## Estado de validación
 
-El Notebook 03 debe reproducir las cifras, generar los gráficos y guardar `Data/Processed/universo_objetos.csv` y `Data/Processed/config_transacciones.json`. Si los resultados reproducidos difieren, se actualizarán este documento y los parámetros antes de ejecutar el experimento del Notebook 04. La configuración aquí registrada es una decisión inicial fundamentada, no una afirmación de que las reglas ya estén validadas.
+Los Notebooks 03 y 04 se ejecutaron con el entorno `.venv` el 2026-12-13 y guardaron sus salidas. El Notebook 03 reprodujo las cifras exploratorias y generó `Data/Processed/universo_objetos.csv` y `Data/Processed/config_transacciones.json`. El Notebook 04 comparó A/B con dos ajustes de soporte y confianza; generó transacciones, `comparacion_configuraciones.csv` y `reglas_elegidas.csv`.
+
+La selección automática actual es **B, S2 (amplio)**: 1.188 reglas, frente a 7 para A/S1, 166 para A/S2 y 101 para B/S1. En la permutación aleatoria ejecutada para cada combinación de configuración y umbrales no aparecieron reglas; el lift fue mayor que 1 en el test para el top 50 de entrenamiento en las cuatro. Estos resultados son evidencia exploratoria, no una selección final: B/S2 produce muchas reglas y el criterio automático favorece el mayor número cuando las demás métricas empatan. Antes de la entrega se debe escoger y justificar manualmente una configuración manejable, revisar la redundancia entre objetos relacionados y evitar interpretar una sola permutación por combinación como prueba estadística definitiva.

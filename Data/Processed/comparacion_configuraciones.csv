@@ -1,0 +1,5 @@
+config,ajuste,itemsets_frecuentes,reglas,reglas_en_azar,soporte_mediano_%,confianza_mediana,lift_mediano,lift_max,% con lift>1 en test,lift_mediano_test
+A,S1 (estricto),381,7,0,5.9289,0.7372,7.7884,9.5039,100.0,5.826
+A,S2 (amplio),2574,166,0,2.6186,0.678,11.2529,30.946,100.0,27.8418
+B,S1 (estricto),789,101,0,6.2747,0.7192,7.3893,12.8032,100.0,8.678
+B,S2 (amplio),5569,1188,0,2.3221,0.8333,8.3962,38.0581,100.0,8.8805

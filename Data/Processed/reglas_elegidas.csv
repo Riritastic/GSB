@@ -1,0 +1,1189 @@
+antecedente,consecuente,soporte,confianza,lift,dias
+Oathplate legs:baja + Oathplate shards:baja,Oathplate chest:baja,0.0217,0.9778,38.0581,44
+Oathplate armour set:sube + Oathplate chest:sube,Oathplate legs:sube,0.0203,0.9762,37.9963,41
+Oathplate shards:baja,Oathplate chest:baja,0.0232,0.9038,35.1805,47
+Oathplate chest:baja,Oathplate legs:baja,0.0227,0.8846,34.432,46
+Oathplate shards:baja,Oathplate legs:baja,0.0222,0.8654,33.6834,45
+Oathplate legs:sube,Oathplate chest:sube,0.0222,0.8654,33.6834,45
+Oathplate legs:sube,Oathplate armour set:sube,0.0212,0.8269,32.1864,43
+Oathplate armour set:sube,Oathplate chest:sube,0.0208,0.8077,31.4379,42
+Oathplate armour set:baja,Oathplate legs:baja,0.0203,0.7885,30.6893,41
+Burning claws:sube,Burning claw:sube,0.0351,0.8659,21.3718,71
+Burning claw:baja,Burning claws:baja,0.0341,0.8415,20.7698,69
+Aldarium:baja,Goading potion(4):baja,0.0267,0.72,19.4304,54
+Prayer regeneration potion(4):baja,Aldarium:baja,0.0237,0.64,17.2715,48
+Prayer regeneration potion(4):baja,Goading potion(4):baja,0.0232,0.6267,16.9116,47
+Aldarium:sube,Prayer regeneration potion(4):sube,0.0217,0.5867,15.8322,44
+Goading potion(4):sube,Aldarium:sube,0.0212,0.5733,15.4724,43
+Masori body (f):baja + Masori chaps:baja,Masori chaps (f):baja,0.0375,0.962,12.9809,76
+Masori body (f):sube + Masori mask (f):sube,Masori armour set (f):sube,0.0227,0.9583,12.9311,46
+Masori body:sube + Masori chaps (f):sube,Masori body (f):sube,0.0306,0.9538,12.8706,62
+Masori armour set (f):sube + Masori body:sube,Masori body (f):sube,0.0385,0.9512,12.8351,78
+Venator bow (uncharged):sube,Venator shard:sube,0.0578,0.8603,12.8032,117
+Masori body:baja + Masori mask (f):baja,Masori body (f):baja,0.0242,0.9423,12.7149,49
+Masori chaps (f):sube + Masori mask (f):sube,Masori armour set (f):sube,0.0237,0.9412,12.6996,48
+Venator shard:baja,Venator bow (uncharged):baja,0.0568,0.8456,12.5843,115
+Masori body:sube + Masori chaps (f):sube,Masori armour set (f):sube,0.0296,0.9231,12.4554,60
+Masori body (f):sube + Masori chaps (f):sube,Masori armour set (f):sube,0.0351,0.9221,12.4419,71
+Masori chaps:baja + Masori mask (f):baja,Masori armour set (f):baja,0.0227,0.92,12.4139,46
+Torva platebody (damaged):baja + Torva platelegs:baja,Torva platelegs (damaged):baja,0.0282,0.8028,12.4038,57
+Masori body (f):sube + Masori chaps:sube,Masori armour set (f):sube,0.0331,0.9178,12.3843,67
+Masori body:baja + Masori chaps (f):baja,Masori chaps:baja,0.0375,0.9157,12.3553,76
+Masori armour set (f):baja + Masori body:baja,Masori body (f):baja,0.0425,0.9149,12.345,86
+Masori body (f):baja + Masori chaps (f):baja,Masori armour set (f):baja,0.042,0.914,12.3326,85
+Masori armour set (f):baja + Masori chaps:baja,Masori chaps (f):baja,0.0415,0.913,12.32,84
+Masori body (f):baja + Masori chaps:baja,Masori armour set (f):baja,0.0356,0.9114,12.2977,72
+Masori chaps (f):baja + Masori mask:baja,Masori armour set (f):baja,0.0247,0.9091,12.2667,50
+Torva full helm:baja + Torva platelegs:baja,Torva platelegs (damaged):baja,0.0301,0.7922,12.2399,61
+Masori chaps (f):baja + Osmumten's fang:baja,Masori chaps:baja,0.0237,0.9057,12.2204,48
+Torva full helm:sube + Torva platebody:sube,Torva platebody (damaged):sube,0.0252,0.7727,12.2188,51
+Sunfire fanatic chausses:baja,Sunfire fanatic armour set:baja,0.0257,0.5591,12.1688,52
+Masori chaps:baja + Masori mask (f):baja,Masori chaps (f):baja,0.0222,0.9,12.144,45
+Masori armour set (f):sube + Masori chaps:sube,Masori chaps (f):sube,0.04,0.9,12.144,81
+Torva full helm (damaged):baja + Torva platelegs:baja,Torva platelegs (damaged):baja,0.0217,0.7857,12.1396,44
+Masori armour set (f):baja + Zaryte vambraces:baja,Masori body (f):baja,0.0212,0.8958,12.0878,43
+Masori chaps (f):baja + Masori mask:baja,Masori body (f):baja,0.0242,0.8909,12.0213,49
+Masori body (f):baja + Masori mask (f):baja,Masori armour set (f):baja,0.0272,0.8871,11.9699,55
+Masori chaps (f):baja + Osmumten's fang:baja,Masori armour set (f):baja,0.0232,0.8868,11.9658,47
+Masori body:baja + Masori mask (f):baja,Masori armour set (f):baja,0.0227,0.8846,11.9364,46
+Torva platebody:sube + Torva platelegs (damaged):sube,Torva platebody (damaged):sube,0.0242,0.7538,11.9202,49
+Masori body (f):baja + Masori mask:baja,Masori armour set (f):baja,0.0262,0.8833,11.9191,53
+Masori body:baja + Masori mask:baja,Masori body (f):baja,0.0252,0.8793,11.8648,51
+Masori chaps (f):baja + Masori mask (f):baja,Masori armour set (f):baja,0.0252,0.8793,11.8648,51
+Masori body (f):sube + Masori chaps:sube,Masori chaps (f):sube,0.0316,0.8767,11.8298,64
+Torva platebody:sube + Torva platelegs:sube,Torva platebody (damaged):sube,0.0341,0.7419,11.7319,69
+Sunfire fanatic cuirass:sube,Sunfire fanatic armour set:sube,0.0247,0.5376,11.7008,50
+Accursed sceptre (u):sube,Accursed sceptre (au):sube,0.0519,0.7778,11.6609,105
+Masori body:sube + Masori chaps (f):sube,Masori chaps:sube,0.0277,0.8615,11.625,56
+Masori body:baja + Masori chaps (f):baja,Masori body (f):baja,0.0351,0.8554,11.5425,71
+Torva full helm (damaged):baja + Torva platebody:baja,Torva platelegs (damaged):baja,0.0203,0.7455,11.5176,41
+Torva platebody:baja + Torva platelegs:baja,Torva platelegs (damaged):baja,0.0361,0.7449,11.509,73
+Torva full helm:baja + Torva platebody:baja,Torva platebody (damaged):baja,0.0267,0.72,11.4746,54
+Masori body:sube + Masori chaps:sube,Masori body (f):sube,0.0306,0.8493,11.4601,62
+Masori body:baja + Osmumten's fang:baja,Masori body (f):baja,0.0222,0.8491,11.4566,45
+Masori body (f):baja + Masori chaps:baja,Masori body:baja,0.0331,0.8481,11.4437,67
+Torva full helm:baja + Torva platelegs (damaged):baja,Torva full helm (damaged):baja,0.0227,0.6866,11.3903,46
+Masori body:baja + Masori chaps (f):baja,Masori armour set (f):baja,0.0346,0.8434,11.3799,70
+Accursed sceptre (au):baja,Accursed sceptre (u):baja,0.0504,0.7556,11.3277,102
+Sunfire fanatic cuirass:baja,Sunfire fanatic armour set:baja,0.0237,0.5161,11.2327,48
+Torva platebody (damaged):sube + Torva platelegs (damaged):sube,Torva platelegs:sube,0.0237,0.96,11.2314,48
+Torva full helm:baja + Torva platelegs:baja,Torva full helm (damaged):baja,0.0257,0.6753,11.2037,52
+Masori body:baja + Masori mask:baja,Masori armour set (f):baja,0.0237,0.8276,11.1669,48
+Masori chaps (f):baja + Masori mask (f):baja,Masori body (f):baja,0.0237,0.8276,11.1669,48
+Torva platebody:baja + Torva platelegs (damaged):baja,Torva platebody (damaged):baja,0.0287,0.6988,11.1367,58
+Masori chaps:baja + Masori mask (f):baja,Masori body (f):baja,0.0203,0.82,11.0645,41
+Torva full helm:baja + Torva platebody:baja,Torva full helm (damaged):baja,0.0247,0.6667,11.0601,50
+Masori chaps (f):baja + Masori mask:baja,Masori chaps:baja,0.0222,0.8182,11.04,45
+Sunfire fanatic chausses:sube,Sunfire fanatic armour set:sube,0.0232,0.5054,10.9987,47
+Masori chaps:baja + Osmumten's fang:baja,Masori armour set (f):baja,0.0217,0.8148,10.9946,44
+Torva platebody:sube + Torva platelegs (damaged):sube,Torva platelegs:sube,0.0301,0.9385,10.9795,61
+Masori body (f):baja + Osmumten's fang:baja,Masori armour set (f):baja,0.0232,0.8103,10.9343,47
+Torva full helm:baja + Torva platebody:baja,Torva platelegs (damaged):baja,0.0262,0.7067,10.9183,53
+Masori body:sube + Masori chaps:sube,Masori armour set (f):sube,0.0292,0.8082,10.9056,59
+Nihil horn:baja + Zaryte vambraces:baja,Zaryte crossbow:baja,0.0203,0.9318,10.9017,41
+Masori armour set (f):sube + Masori mask:sube,Masori mask (f):sube,0.0227,0.807,10.8894,46
+Torva full helm:baja + Torva platebody (damaged):baja,Torva platelegs (damaged):baja,0.0208,0.7,10.8153,42
+Masori armour set (f):baja + Masori mask:baja,Masori mask (f):baja,0.0237,0.8,10.7947,48
+Masori chaps (f):baja + Masori mask:baja,Masori body:baja,0.0217,0.8,10.7947,44
+Torva platebody (damaged):baja + Torva platelegs:baja,Torva platebody:baja,0.0321,0.9155,10.7107,65
+Torva platebody (damaged):sube,Torva platebody:sube,0.0573,0.9063,10.6026,116
+Masori chaps:baja + Masori mask:baja,Masori body:baja,0.0217,0.7857,10.6019,44
+Masori chaps:baja + Masori mask:baja,Masori armour set (f):baja,0.0217,0.7857,10.6019,44
+Masori body (f):baja + Masori mask:baja,Masori mask (f):baja,0.0232,0.7833,10.5698,47
+Masori chaps (f):baja + Masori mask:baja,Masori mask (f):baja,0.0212,0.7818,10.5493,43
+Masori chaps (f):baja + Osmumten's fang:baja,Masori body (f):baja,0.0203,0.7736,10.4382,41
+Masori chaps:baja + Masori mask:baja,Masori body (f):baja,0.0208,0.75,10.12,42
+Masori body (f):baja,Masori armour set (f):baja,0.0548,0.74,9.9851,111
+Masori armour set (f):baja + Masori chaps:baja,Masori body:baja,0.0336,0.7391,9.9733,68
+Inquisitor's great helm:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.0405,0.988,9.8503,82
+Masori chaps (f):baja,Masori armour set (f):baja,0.0539,0.7267,9.8052,109
+Ancestral hat:sube + Ancestral robe bottom:sube,Ancestral robes set:sube,0.0262,0.9815,9.7858,53
+Ancestral robe top:baja + Scythe of Vitur (uncharged):baja,Ancestral robes set:baja,0.0222,0.9783,9.7537,45
+Amulet of torture:baja + Enhanced crystal weapon seed:baja,Necklace of anguish:baja,0.0208,0.9767,9.7386,42
+Torva full helm:baja + Torva platelegs:baja,Torva platebody (damaged):baja,0.0232,0.6104,9.7278,47
+Ancestral hat:baja + Ancestral robe top:baja,Ancestral robes set:baja,0.0316,0.9697,9.6683,64
+Ancestral robe top:baja + Imbued heart:baja,Ancestral robes set:baja,0.0292,0.9672,9.6435,59
+Ancestral robe top:baja + Hydra's claw:baja,Ancestral robes set:baja,0.0272,0.9649,9.6206,55
+Ancestral robe top:baja + Saradomin godsword:baja,Ancestral robes set:baja,0.0262,0.9636,9.6079,53
+Torva full helm:baja,Torva full helm (damaged):baja,0.0494,0.578,9.5897,100
+Ancestral robe bottom:sube + Ancestral robe top:sube,Ancestral robes set:sube,0.0494,0.9615,9.587,100
+Dragon hunter lance:baja + Primordial crystal:baja,Primordial boots:baja,0.0247,0.9615,9.587,50
+Amulet of torture:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0642,0.9559,9.5306,130
+Justiciar armour set:sube + Primordial crystal:sube,Primordial boots:sube,0.0212,0.9556,9.5273,43
+Ancestral robe bottom:sube + Primordial boots:sube,Ancestral robes set:sube,0.0208,0.9545,9.5172,42
+Inquisitor's hauberk:sube + Inquisitor's plateskirt:sube,Inquisitor's armour set:sube,0.0514,0.9541,9.5131,104
+Ring of suffering:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0603,0.9531,9.5031,122
+Ancestral robe top:baja + Dragon hunter crossbow:baja,Ancestral robes set:baja,0.0292,0.9516,9.488,59
+Ancestral robe top:baja + Dragon hunter lance:baja,Ancestral robes set:baja,0.0282,0.95,9.4719,57
+Masori body:baja,Masori body (f):baja,0.0519,0.7,9.4453,105
+Masori chaps (f):baja,Masori chaps:baja,0.0519,0.7,9.4453,105
+Masori chaps:sube,Masori chaps (f):sube,0.0519,0.7,9.4453,105
+Ancestral robe bottom:baja + Ancestral robe top:baja,Ancestral robes set:baja,0.0524,0.9464,9.4363,106
+Zamorakian hasta:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0257,0.9455,9.4266,52
+Primordial boots:sube + Ring of suffering:sube,Primordial crystal:sube,0.0227,0.9388,9.4063,46
+Necklace of anguish:sube + Primordial boots:sube,Primordial crystal:sube,0.0227,0.9388,9.4063,46
+Bandos godsword:sube + Primordial boots:sube,Primordial crystal:sube,0.0227,0.9388,9.4063,46
+Ancestral hat:baja + Ancestral robe bottom:baja,Ancestral robes set:baja,0.0321,0.942,9.3924,65
+Dragon hunter lance:baja + Dragonfire ward:baja,Hydra's claw:baja,0.0262,0.9138,9.3884,53
+Hydra's claw:baja + Zamorakian hasta:baja,Dragon hunter lance:baja,0.0237,0.9412,9.3839,48
+Inquisitor's great helm:sube + Inquisitor's hauberk:sube,Inquisitor's armour set:sube,0.0316,0.9412,9.3839,64
+Justiciar chestguard:sube + Primordial crystal:sube,Primordial boots:sube,0.0227,0.9388,9.36,46
+Torva full helm (damaged):baja + Torva platebody:baja,Torva platelegs:baja,0.0217,0.8,9.3595,44
+Masori body:sube,Masori body (f):sube,0.0514,0.6933,9.3554,104
+Masori armour set (f):sube,Masori chaps (f):sube,0.0514,0.6933,9.3554,104
+Armadyl chainskirt:baja + Bandos hilt:baja,Bandos godsword:baja,0.0222,0.9375,9.3473,45
+Amulet of torture:sube + Dragon warhammer:sube,Necklace of anguish:sube,0.0212,0.9348,9.3202,43
+Dragon warhammer:sube + Zenyte shard:sube,Necklace of anguish:sube,0.0212,0.9348,9.3202,43
+Ring of suffering:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0627,0.9338,9.3106,127
+Ancestral robe top:baja + Armadyl helmet:baja,Ancestral robes set:baja,0.0208,0.9333,9.3057,42
+Kodai insignia:baja + Necklace of anguish:baja,Ring of suffering:baja,0.0208,0.9333,9.3057,42
+Basilisk jaw:sube + Primordial boots:sube,Primordial crystal:sube,0.0257,0.9286,9.3041,52
+Ancestral robe top:baja + Justiciar armour set:baja,Ancestral robes set:baja,0.0203,0.9318,9.2906,41
+Necklace of anguish:sube + Ranger boots:sube,Pegasian boots:sube,0.0203,0.9318,9.2906,41
+Inquisitor's great helm:sube + Inquisitor's plateskirt:sube,Inquisitor's armour set:sube,0.0331,0.9306,9.2781,67
+Ancestral robe top:baja + Bandos godsword:baja,Ancestral robes set:baja,0.0257,0.9286,9.2583,52
+Ancestral robe top:baja + Kodai wand:baja,Ancestral robes set:baja,0.0257,0.9286,9.2583,52
+Dinh's bulwark:baja + Dragon hunter lance:baja,Hydra's claw:baja,0.0222,0.9,9.2467,45
+Harmonised orb:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.0252,0.9273,9.2453,51
+Kodai wand:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0252,0.9273,9.2453,51
+Grimy snapdragon:sube + Snapdragon potion (unf):sube,Snapdragon:sube,0.0558,0.9262,9.2349,113
+Torva full helm (damaged):sube,Torva full helm:sube,0.0474,0.7869,9.2061,96
+Torva full helm:baja + Torva platebody:baja,Torva platelegs:baja,0.0292,0.7867,9.2035,59
+Kodai wand:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0237,0.9231,9.2035,48
+Kodai wand:baja + Zenyte shard:baja,Amulet of torture:baja,0.0237,0.9231,9.2035,48
+Ancestral robe top:baja + Bandos tassets:baja,Ancestral robes set:baja,0.0237,0.9231,9.2035,48
+Primordial boots:sube + Zenyte shard:sube,Primordial crystal:sube,0.0222,0.9184,9.2019,45
+Torva platelegs (damaged):baja,Torva platelegs:baja,0.0509,0.7863,9.1988,103
+Justiciar chestguard:sube + Justiciar faceguard:sube,Justiciar armour set:sube,0.0351,0.9221,9.1935,71
+Justiciar faceguard:sube + Justiciar legguards:sube,Justiciar armour set:sube,0.0292,0.9219,9.1915,59
+Primordial boots:sube + Twisted bow:sube,Primordial crystal:sube,0.0217,0.9167,9.1848,44
+Masori body (f):sube,Masori armour set (f):sube,0.0504,0.68,9.1755,102
+Ancestral robe top:baja + Inquisitor's mace:baja,Ancestral robes set:baja,0.0227,0.92,9.1728,46
+Armadyl chainskirt:baja + Ring of suffering:baja,Armadyl chestplate:baja,0.0227,0.92,9.1728,46
+Primordial boots:baja + Zenyte shard:baja,Primordial crystal:baja,0.0267,0.9153,9.1707,54
+Amulet of torture:baja + Archers ring:baja,Necklace of anguish:baja,0.0222,0.9184,9.1565,45
+Dragon hunter lance:baja + Inquisitor's hauberk:baja,Inquisitor's armour set:baja,0.0222,0.9184,9.1565,45
+Inquisitor's mace:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.038,0.9167,9.1396,77
+Dragonfire shield:baja + Zenyte shard:baja,Amulet of torture:baja,0.0217,0.9167,9.1396,44
+Pegasian boots:baja + Primordial crystal:baja,Primordial boots:baja,0.0272,0.9167,9.1396,55
+Kodai insignia:baja + Necklace of anguish:baja,Zenyte shard:baja,0.0203,0.9111,9.1292,41
+Dragon warhammer:sube + Primordial boots:sube,Primordial crystal:sube,0.0203,0.9111,9.1292,41
+Inquisitor's hauberk:baja + Scythe of Vitur (uncharged):baja,Inquisitor's armour set:baja,0.0212,0.9149,9.1219,43
+Bandos hilt:baja + Justiciar faceguard:baja,Bandos godsword:baja,0.0212,0.9149,9.1219,43
+Ancestral robes set:baja + Sanguinesti staff (uncharged):baja,Ancestral robe top:baja,0.0316,0.9143,9.1158,64
+Ring of suffering:baja + Zenyte shard:baja,Amulet of torture:baja,0.0578,0.9141,9.1136,117
+Inquisitor's hauberk:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.0524,0.9138,9.1109,106
+Grimy snapdragon:baja + Snapdragon potion (unf):baja,Snapdragon:baja,0.0524,0.9138,9.1109,106
+Primordial crystal:sube + Sanguinesti staff (uncharged):sube,Primordial boots:sube,0.0262,0.9138,9.1109,53
+Inquisitor's great helm:baja + Inquisitor's hauberk:baja,Inquisitor's armour set:baja,0.0366,0.9136,9.1088,74
+Justiciar legguards:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0208,0.913,9.1034,42
+Ancestral robe top:baja + Ring of suffering:baja,Ancestral robes set:baja,0.0208,0.913,9.1034,42
+Hydra's claw:baja + Twisted bow:baja,Dragon hunter lance:baja,0.0203,0.9111,9.0842,41
+Eternal boots:baja + Necklace of anguish:baja,Tormented bracelet:baja,0.0203,0.9111,9.0842,41
+Snapdragon:baja + Spectral spirit shield:baja,Snapdragon potion (unf):baja,0.0203,0.9111,9.0842,41
+Amulet of torture:baja + Uncharged toxic trident:baja,Tormented bracelet:baja,0.0203,0.9111,9.0842,41
+Amulet of torture:baja + Toxic blowpipe (empty):baja,Necklace of anguish:baja,0.0203,0.9111,9.0842,41
+Ancestral robes set:sube + Twisted bow:sube,Ancestral robe top:sube,0.0252,0.9107,9.0802,51
+Ancestral robe bottom:baja + Saradomin godsword:baja,Ancestral robes set:baja,0.0252,0.9107,9.0802,51
+Kodai wand:baja + Necklace of anguish:baja,Ring of suffering:baja,0.0247,0.9091,9.064,50
+Amulet of torture:sube + Primordial boots:sube,Primordial crystal:sube,0.0232,0.9038,9.0564,47
+Armadyl chestplate:baja + Hydra's claw:baja,Armadyl chainskirt:baja,0.0242,0.9074,9.0473,49
+Dragon warhammer:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.0242,0.9074,9.0473,49
+Dragon hunter lance:sube + Dragon warhammer:sube,Hydra's claw:sube,0.0217,0.88,9.0412,44
+Hydra's claw:baja + Justiciar chestguard:baja,Dragon hunter lance:baja,0.0237,0.9057,9.0298,48
+Armadyl chestplate:baja + Bandos chestplate:baja,Armadyl chainskirt:baja,0.0237,0.9057,9.0298,48
+Torva platebody:baja,Torva platebody (damaged):baja,0.0484,0.5665,9.0279,98
+Primordial boots:sube + Tormented bracelet:sube,Primordial crystal:sube,0.0222,0.9,9.0178,45
+Bandos tassets:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0232,0.9038,9.0117,47
+Kodai wand:baja + Zenyte shard:baja,Ring of suffering:baja,0.0232,0.9038,9.0117,47
+Kodai wand:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0232,0.9038,9.0117,47
+Primordial boots:sube + Ranger boots:sube,Primordial crystal:sube,0.0262,0.8983,9.0008,53
+Nihil horn:baja,Zaryte crossbow:baja,0.0558,0.7687,8.9934,113
+Elysian spirit shield:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0227,0.902,8.9929,46
+Bandos hilt:baja + Hydra's claw:baja,Bandos godsword:baja,0.0227,0.902,8.9929,46
+Bandos hilt:baja + Kodai wand:baja,Bandos godsword:baja,0.0227,0.902,8.9929,46
+Necklace of anguish:baja + Zamorakian spear:baja,Amulet of torture:baja,0.0227,0.902,8.9929,46
+Dragon hunter crossbow:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0361,0.9012,8.9857,73
+Bandos chestplate:sube + Primordial boots:sube,Primordial crystal:sube,0.0257,0.8966,8.9833,52
+Ancestral hat:baja + Primordial boots:baja,Primordial crystal:baja,0.0212,0.8958,8.9761,43
+Ancestral hat:sube + Ancestral robe top:sube,Ancestral robes set:sube,0.0267,0.9,8.9734,54
+Ancestral robe top:baja + Elysian spirit shield:baja,Ancestral robes set:baja,0.0222,0.9,8.9734,45
+Ancestral robe top:baja + Primordial boots:baja,Ancestral robes set:baja,0.0222,0.9,8.9734,45
+Amulet of torture:baja + Pegasian boots:baja,Necklace of anguish:baja,0.0306,0.8986,8.9589,62
+Ancestral robe top:baja + Twisted bow:baja,Ancestral robes set:baja,0.0262,0.8983,8.9565,53
+Armadyl chainskirt:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0217,0.898,8.9531,44
+Armadyl chainskirt:baja + Zenyte shard:baja,Armadyl chestplate:baja,0.0217,0.898,8.9531,44
+Bow of Faerdhinen (inactive):baja + Necklace of anguish:baja,Ring of suffering:baja,0.0217,0.898,8.9531,44
+Blade of Saeldor (inactive):baja + Bow of Faerdhinen (inactive):baja,Enhanced crystal weapon seed:baja,0.0385,0.8478,8.9375,78
+Amulet of torture:sube + Tormented bracelet:sube,Necklace of anguish:sube,0.0598,0.8963,8.9365,121
+Dragonfire shield:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0212,0.8958,8.9319,43
+Elysian spirit shield:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.0212,0.8958,8.9319,43
+Sanguinesti staff (uncharged):baja + Zenyte shard:baja,Necklace of anguish:baja,0.0212,0.8958,8.9319,43
+Justiciar chestguard:baja + Zenyte shard:baja,Amulet of torture:baja,0.0212,0.8958,8.9319,43
+Amulet of torture:baja + Ancestral robe bottom:baja,Ancestral robes set:baja,0.0212,0.8958,8.9319,43
+Hydra's claw:sube + Sanguinesti staff (uncharged):sube,Dragon hunter lance:sube,0.0212,0.8958,8.9319,43
+Bow of Faerdhinen (inactive):baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0212,0.8958,8.9319,43
+Amulet of torture:baja + Ancestral hat:baja,Zenyte shard:baja,0.0203,0.8913,8.9307,41
+Necklace of anguish:baja + Scythe of Vitur (uncharged):baja,Zenyte shard:baja,0.0203,0.8913,8.9307,41
+Basilisk jaw:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0252,0.8947,8.9209,51
+Armadyl chestplate:baja + Dragon hunter crossbow:baja,Armadyl chainskirt:baja,0.0252,0.8947,8.9209,51
+Pegasian boots:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0292,0.8939,8.913,59
+Ancestral robe bottom:sube + Sanguinesti staff (uncharged):sube,Ancestral robes set:sube,0.0208,0.8936,8.9098,42
+Armadyl chestplate:baja + Justiciar legguards:baja,Armadyl chainskirt:baja,0.0208,0.8936,8.9098,42
+Armadyl chainskirt:baja + Justiciar faceguard:baja,Armadyl chestplate:baja,0.0208,0.8936,8.9098,42
+Dragon warhammer:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0208,0.8936,8.9098,42
+Dragon warhammer:baja + Zenyte shard:baja,Amulet of torture:baja,0.0208,0.8936,8.9098,42
+Primordial crystal:baja + Saradomin godsword:baja,Primordial boots:baja,0.0208,0.8936,8.9098,42
+Ancestral robe top:sube + Primordial boots:sube,Ancestral robes set:sube,0.0208,0.8936,8.9098,42
+Enhanced crystal weapon seed:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0208,0.8936,8.9098,42
+Justiciar faceguard:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0247,0.8929,8.9022,50
+Ancestral robe bottom:baja + Dragon warhammer:baja,Ancestral robes set:baja,0.0247,0.8929,8.9022,50
+Amulet of torture:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0657,0.8926,8.8998,133
+Dragon hunter lance:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0287,0.8923,8.8967,58
+Ancestral robe bottom:baja + Inquisitor's mace:baja,Ancestral robes set:baja,0.0203,0.8913,8.8867,41
+Justiciar legguards:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0203,0.8913,8.8867,41
+Abyssal bludgeon:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0203,0.8913,8.8867,41
+Crystal armour seed:baja + Necklace of anguish:baja,Ring of suffering:baja,0.0203,0.8913,8.8867,41
+Ancestral robe top:sube + Inquisitor's armour set:sube,Ancestral robes set:sube,0.0203,0.8913,8.8867,41
+Amulet of torture:baja + Blade of Saeldor (inactive):baja,Necklace of anguish:baja,0.0203,0.8913,8.8867,41
+Amulet of torture:baja + Blade of Saeldor (inactive):baja,Ring of suffering:baja,0.0203,0.8913,8.8867,41
+Bandos hilt:baja + Ghrazi rapier:baja,Bandos godsword:baja,0.0203,0.8913,8.8867,41
+Amulet of torture:baja + Ancestral robe top:baja,Tormented bracelet:baja,0.0203,0.8913,8.8867,41
+Amulet of torture:baja + Twisted bow:baja,Necklace of anguish:baja,0.0203,0.8913,8.8867,41
+Amulet of fury:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0203,0.8913,8.8867,41
+Dragon warhammer:sube + Zenyte shard:sube,Ring of suffering:sube,0.0203,0.8913,8.8867,41
+Dragon warhammer:sube + Zenyte shard:sube,Tormented bracelet:sube,0.0203,0.8913,8.8867,41
+Armadyl chestplate:baja + Toxic blowpipe (empty):baja,Armadyl chainskirt:baja,0.0203,0.8913,8.8867,41
+Kodai insignia:baja + Zenyte shard:baja,Amulet of torture:baja,0.0203,0.8913,8.8867,41
+Armadyl chestplate:baja + Kodai insignia:baja,Armadyl chainskirt:baja,0.0203,0.8913,8.8867,41
+Armadyl chainskirt:baja + Masori armour set (f):baja,Armadyl chestplate:baja,0.0203,0.8913,8.8867,41
+Bandos chestplate:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0242,0.8909,8.8828,49
+Necklace of anguish:baja + Ranger boots:baja,Pegasian boots:baja,0.0242,0.8909,8.8828,49
+Necklace of anguish:baja + Ranger boots:baja,Amulet of torture:baja,0.0242,0.8909,8.8828,49
+Kodai wand:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0242,0.8909,8.8828,49
+Armadyl crossbow:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0242,0.8909,8.8828,49
+Armadyl crossbow:sube + Primordial crystal:sube,Primordial boots:sube,0.0242,0.8909,8.8828,49
+Ring of suffering:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0563,0.8906,8.8799,114
+Justiciar faceguard:baja + Justiciar legguards:baja,Justiciar armour set:baja,0.0321,0.8904,8.8778,65
+Amulet of torture:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0637,0.8897,8.8703,129
+Primordial boots:baja + Ring of suffering:baja,Primordial crystal:baja,0.0267,0.8852,8.87,54
+Hydra's claw:baja + Primordial boots:baja,Dragon hunter lance:baja,0.0237,0.8889,8.8626,48
+Tormented bracelet:baja + Zenyte shard:baja,Amulet of torture:baja,0.0627,0.8881,8.8549,127
+Pegasian boots:sube + Primordial boots:sube,Primordial crystal:sube,0.0262,0.8833,8.8508,53
+Ancestral robe bottom:baja + Imbued heart:baja,Ancestral robes set:baja,0.0272,0.8871,8.8447,55
+Saradomin godsword:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0272,0.8871,8.8447,55
+Ancestral robes set:baja + Dragon claws:baja,Ancestral robe top:baja,0.0272,0.8871,8.8447,55
+Bandos hilt:baja + Bandos tassets:baja,Bandos godsword:baja,0.0232,0.8868,8.8417,47
+Armadyl crossbow:baja + Bandos hilt:baja,Bandos godsword:baja,0.0232,0.8868,8.8417,47
+Amulet of torture:baja + Armadyl chestplate:baja,Necklace of anguish:baja,0.0232,0.8868,8.8417,47
+Torva platelegs (damaged):sube,Torva platelegs:sube,0.0489,0.7557,8.8415,99
+Primordial boots:sube + Saradomin godsword:sube,Primordial crystal:sube,0.0222,0.8824,8.841,45
+Craw's bow (u):baja + Dragon hunter lance:baja,Hydra's claw:baja,0.0212,0.86,8.8357,43
+Amulet of torture:sube + Tormented bracelet:sube,Zenyte shard:sube,0.0588,0.8815,8.8323,119
+Pegasian boots:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0267,0.8852,8.8263,54
+Armadyl chestplate:baja + Dragon hunter lance:baja,Armadyl chainskirt:baja,0.0267,0.8852,8.8263,54
+Bandos hilt:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0227,0.8846,8.82,46
+Hydra's claw:baja + Necklace of anguish:baja,Dragon hunter lance:baja,0.0262,0.8833,8.8072,53
+Hydra's claw:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0262,0.8833,8.8072,53
+Necklace of anguish:baja + Primordial boots:baja,Amulet of torture:baja,0.0262,0.8833,8.8072,53
+Saradomin godsword:baja + Zenyte shard:baja,Amulet of torture:baja,0.0262,0.8833,8.8072,53
+Dragon hunter lance:baja + Elysian spirit shield:baja,Hydra's claw:baja,0.0267,0.8571,8.8064,54
+Grimy ranarr weed:sube + Ranarr potion (unf):sube,Ranarr weed:sube,0.041,0.883,8.8037,83
+Dragon bolts (unf):sube + Ruby dragon bolts:sube,Dragon bolts:sube,0.041,0.883,8.8037,83
+Ring of suffering:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0593,0.8824,8.7975,120
+Dragon claws:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0222,0.8824,8.7975,45
+Kodai wand:sube + Primordial crystal:sube,Primordial boots:sube,0.0222,0.8824,8.7975,45
+Dragon hunter lance:sube + Primordial boots:sube,Primordial crystal:sube,0.0212,0.8776,8.7929,43
+Justiciar chestguard:baja + Justiciar faceguard:baja,Justiciar armour set:baja,0.0331,0.8816,8.7897,67
+Ring of suffering:baja + Saradomin godsword:baja,Necklace of anguish:baja,0.0257,0.8814,8.7875,52
+Bandos chestplate:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0257,0.8814,8.7875,52
+Primordial crystal:baja + Ranger boots:baja,Primordial boots:baja,0.0257,0.8814,8.7875,52
+Tormented bracelet:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0623,0.8811,8.7851,126
+Ancestral robes set:sube + Dragon hunter lance:sube,Hydra's claw:sube,0.0203,0.8542,8.7758,41
+Hydra's claw:baja + Primordial crystal:baja,Primordial boots:baja,0.0217,0.88,8.774,44
+Ancestral robe top:baja + Spectral spirit shield:baja,Ancestral robes set:baja,0.0217,0.88,8.774,44
+Ahrim's armour set:sube + Amulet of torture:sube,Zenyte shard:sube,0.0208,0.875,8.7673,42
+Bandos tassets:sube + Necklace of anguish:sube,Zenyte shard:sube,0.0208,0.875,8.7673,42
+Justiciar armour set:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0252,0.8793,8.7671,51
+Bandos tassets:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0252,0.8793,8.7671,51
+Spectral spirit shield:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0252,0.8793,8.7671,51
+Ancestral robe bottom:baja + Dragon hunter lance:baja,Ancestral robes set:baja,0.0252,0.8793,8.7671,51
+Blade of Saeldor (inactive):sube + Bow of Faerdhinen (inactive):sube,Enhanced crystal weapon seed:sube,0.039,0.8316,8.7662,79
+Dragon hunter lance:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0287,0.8788,8.7619,58
+Grimy toadflax:sube + Toadflax potion (unf):sube,Toadflax:sube,0.0464,0.8785,8.7591,94
+Dragon hunter lance:baja + Kodai insignia:baja,Hydra's claw:baja,0.0257,0.8525,8.7583,52
+Amulet of torture:baja + Justiciar legguards:baja,Necklace of anguish:baja,0.0212,0.8776,8.7496,43
+Harmonised orb:baja + Inquisitor's hauberk:baja,Inquisitor's armour set:baja,0.0212,0.8776,8.7496,43
+Bandos hilt:baja + Imbued heart:baja,Bandos godsword:baja,0.0212,0.8776,8.7496,43
+Armadyl chestplate:baja + Bandos hilt:baja,Bandos godsword:baja,0.0212,0.8776,8.7496,43
+Ahrim's robeskirt:baja + Amulet of torture:baja,Tormented bracelet:baja,0.0212,0.8776,8.7496,43
+Archers ring:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0212,0.8776,8.7496,43
+Ancestral robes set:baja + Zenyte shard:baja,Amulet of torture:baja,0.0212,0.8776,8.7496,43
+Ancestral robe top:baja + Bandos chestplate:baja,Ancestral robes set:baja,0.0212,0.8776,8.7496,43
+Ancestral robe top:baja + Primordial crystal:baja,Ancestral robes set:baja,0.0212,0.8776,8.7496,43
+Archers ring:baja + Pegasian boots:baja,Ranger boots:baja,0.0212,0.8776,8.7496,43
+Ancestral robes set:baja + Ranger boots:baja,Ancestral robe top:baja,0.0212,0.8776,8.7496,43
+Ancestral robe top:baja + Kodai insignia:baja,Ancestral robes set:baja,0.0212,0.8776,8.7496,43
+Armadyl chestplate:sube + Twisted bow:sube,Armadyl chainskirt:sube,0.0212,0.8776,8.7496,43
+Amulet of torture:baja + Primordial boots:baja,Primordial crystal:baja,0.0272,0.873,8.7474,55
+Ahrim's robetop:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0247,0.8772,8.746,50
+Armadyl chainskirt:baja + Bandos tassets:baja,Armadyl chestplate:baja,0.0247,0.8772,8.746,50
+Hydra's claw:baja + Spectral spirit shield:baja,Dragon hunter lance:baja,0.0282,0.8769,8.7433,57
+Amulet of torture:baja + Scythe of Vitur (uncharged):baja,Zenyte shard:baja,0.0203,0.8723,8.7407,41
+Necklace of anguish:sube + Ring of suffering:sube,Zenyte shard:sube,0.0608,0.8723,8.7407,123
+Ancestral robe top:sube + Primordial boots:sube,Primordial crystal:sube,0.0203,0.8723,8.7407,41
+Amulet of torture:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0277,0.875,8.7241,56
+Armadyl chainskirt:baja + Pegasian boots:baja,Armadyl chestplate:baja,0.0277,0.875,8.7241,56
+Hydra's claw:baja + Inquisitor's hauberk:baja,Inquisitor's armour set:baja,0.0208,0.875,8.7241,42
+Armadyl chestplate:sube + Armadyl helmet:sube,Armadyl chainskirt:sube,0.038,0.875,8.7241,77
+Blade of Saeldor (inactive):baja + Necklace of anguish:baja,Ring of suffering:baja,0.0208,0.875,8.7241,42
+Ancestral robes set:baja + Zamorakian hasta:baja,Ancestral robe top:baja,0.0208,0.875,8.7241,42
+Armadyl chestplate:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0242,0.875,8.7241,49
+Archers ring:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0208,0.875,8.7241,42
+Sanguinesti staff (uncharged):baja + Zenyte shard:baja,Ring of suffering:baja,0.0208,0.875,8.7241,42
+Sanguinesti staff (uncharged):baja + Zenyte shard:baja,Amulet of torture:baja,0.0208,0.875,8.7241,42
+Ghrazi rapier:baja + Zenyte shard:baja,Amulet of torture:baja,0.0208,0.875,8.7241,42
+Justiciar chestguard:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0208,0.875,8.7241,42
+Dragonfire shield:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0208,0.875,8.7241,42
+Ancestral robe top:baja + Dragon warhammer:baja,Ancestral robes set:baja,0.0242,0.875,8.7241,49
+Ahrim's armour set:sube + Zenyte shard:sube,Necklace of anguish:sube,0.0208,0.875,8.7241,42
+Ancestral robes set:baja + Justiciar chestguard:baja,Ancestral robe top:baja,0.0208,0.875,8.7241,42
+Ancestral robes set:sube + Primordial crystal:sube,Primordial boots:sube,0.0242,0.875,8.7241,49
+Bow of Faerdhinen (inactive):baja + Zenyte shard:baja,Necklace of anguish:baja,0.0208,0.875,8.7241,42
+Bow of Faerdhinen (inactive):baja + Tormented bracelet:baja,Ring of suffering:baja,0.0208,0.875,8.7241,42
+Necklace of anguish:sube + Tormented bracelet:sube,Zenyte shard:sube,0.0627,0.8699,8.7159,127
+Hydra's claw:baja + Kodai wand:baja,Dragon hunter lance:baja,0.0306,0.8732,8.7066,62
+Ancestral robe bottom:baja + Dragon hunter crossbow:baja,Ancestral robes set:baja,0.0272,0.873,8.7044,55
+Bandos tassets:sube + Primordial crystal:sube,Primordial boots:sube,0.0272,0.873,8.7044,55
+Amulet of torture:baja + Dragon claws:baja,Ring of suffering:baja,0.0237,0.8727,8.7015,48
+Ancestral robe bottom:baja + Hydra's claw:baja,Ancestral robes set:baja,0.0237,0.8727,8.7015,48
+Armadyl crossbow:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0237,0.8727,8.7015,48
+Ahrim's robetop:baja + Necklace of anguish:baja,Tormented bracelet:baja,0.0237,0.8727,8.7015,48
+Ahrim's robetop:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0237,0.8727,8.7015,48
+Kodai wand:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0237,0.8727,8.7015,48
+Ancestral robe bottom:sube + Twisted bow:sube,Ancestral robes set:sube,0.0203,0.8723,8.6976,41
+Ancestral robe bottom:baja + Scythe of Vitur (uncharged):baja,Ancestral robes set:baja,0.0203,0.8723,8.6976,41
+Bandos hilt:baja + Primordial boots:baja,Bandos godsword:baja,0.0203,0.8723,8.6976,41
+Amulet of torture:baja + Scythe of Vitur (uncharged):baja,Ring of suffering:baja,0.0203,0.8723,8.6976,41
+Ring of suffering:baja + Toxic staff (uncharged):baja,Necklace of anguish:baja,0.0203,0.8723,8.6976,41
+Dragon warhammer:sube + Tormented bracelet:sube,Necklace of anguish:sube,0.0203,0.8723,8.6976,41
+Ancestral robe bottom:baja + Zenyte shard:baja,Ancestral robes set:baja,0.0203,0.8723,8.6976,41
+Pegasian boots:sube + Zenyte shard:sube,Tormented bracelet:sube,0.0203,0.8723,8.6976,41
+Imbued heart:sube + Primordial crystal:sube,Primordial boots:sube,0.0203,0.8723,8.6976,41
+Enhanced crystal weapon seed:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0203,0.8723,8.6976,41
+Dragon claws:sube + Primordial boots:sube,Primordial crystal:sube,0.0227,0.8679,8.6964,46
+Hydra's claw:baja + Zenyte shard:baja,Amulet of torture:baja,0.0267,0.871,8.6839,54
+Saradomin godsword:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0267,0.871,8.6839,54
+Hydra's claw:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0257,0.8667,8.6838,52
+Necklace of anguish:baja + Primordial boots:baja,Primordial crystal:baja,0.0257,0.8667,8.6838,52
+Primordial boots:baja + Tormented bracelet:baja,Primordial crystal:baja,0.0257,0.8667,8.6838,52
+Ancestral robe top:sube + Sanguinesti staff (uncharged):sube,Ancestral robes set:sube,0.0232,0.8704,8.678,47
+Dragonfire shield:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0232,0.8704,8.678,47
+Amulet of torture:baja + Elysian spirit shield:baja,Necklace of anguish:baja,0.0232,0.8704,8.678,47
+Inquisitor's plateskirt:baja + Scythe of Vitur (uncharged):baja,Inquisitor's armour set:baja,0.0232,0.8704,8.678,47
+Bandos hilt:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0232,0.8704,8.678,47
+Tormented bracelet:baja + Zamorakian hasta:baja,Amulet of torture:baja,0.0232,0.8704,8.678,47
+Armadyl crossbow:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0232,0.8704,8.678,47
+Ranger boots:baja + Ring of suffering:baja,Pegasian boots:baja,0.0232,0.8704,8.678,47
+Armadyl chestplate:sube + Primordial crystal:sube,Primordial boots:sube,0.0232,0.8704,8.678,47
+Ahrim's armour set:baja + Amulet of torture:baja,Zenyte shard:baja,0.0222,0.8654,8.671,45
+Bandos chestplate:baja + Kodai wand:baja,Kodai insignia:baja,0.0203,0.7193,8.6658,41
+Pegasian boots:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0262,0.8689,8.6628,53
+Hydra's claw:baja + Justiciar chestguard:baja,Justiciar armour set:baja,0.0227,0.8679,8.6536,46
+Elysian spirit shield:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0227,0.8679,8.6536,46
+Bandos hilt:baja + Pegasian boots:baja,Bandos godsword:baja,0.0227,0.8679,8.6536,46
+Tormented bracelet:baja + Twisted buckler:baja,Necklace of anguish:baja,0.0227,0.8679,8.6536,46
+Amulet of torture:baja + Twisted buckler:baja,Necklace of anguish:baja,0.0227,0.8679,8.6536,46
+Armadyl chestplate:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0227,0.8679,8.6536,46
+Elysian spirit shield:baja + Zenyte shard:baja,Amulet of torture:baja,0.0227,0.8679,8.6536,46
+Elysian spirit shield:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0227,0.8679,8.6536,46
+Ancestral robe bottom:baja + Bandos chestplate:baja,Ancestral robes set:baja,0.0227,0.8679,8.6536,46
+Dragon warhammer:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0227,0.8679,8.6536,46
+Bandos tassets:baja + Saradomin godsword:baja,Bandos chestplate:baja,0.0227,0.8679,8.6536,46
+Inquisitor's hauberk:baja + Inquisitor's mace:baja,Inquisitor's armour set:baja,0.0356,0.8675,8.6491,72
+Eternal boots:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0217,0.8627,8.6445,44
+Bandos chestplate:sube + Ring of suffering:sube,Zenyte shard:sube,0.0217,0.8627,8.6445,44
+Hydra's claw:baja + Ring of suffering:baja,Dragon hunter lance:baja,0.0257,0.8667,8.6411,52
+Hydra's claw:baja + Sanguinesti staff (uncharged):baja,Dragon hunter lance:baja,0.0257,0.8667,8.6411,52
+Saradomin godsword:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0257,0.8667,8.6411,52
+Necklace of anguish:baja + Primordial crystal:baja,Zenyte shard:baja,0.0277,0.8615,8.6324,56
+Dragonfire shield:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0222,0.8654,8.6283,45
+Ancestral robe top:baja + Ghrazi rapier:baja,Ancestral robes set:baja,0.0222,0.8654,8.6283,45
+Basilisk jaw:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0222,0.8654,8.6283,45
+Ahrim's armour set:baja + Amulet of torture:baja,Tormented bracelet:baja,0.0222,0.8654,8.6283,45
+Archers ring:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0222,0.8654,8.6283,45
+Ahrim's armour set:baja + Amulet of torture:baja,Necklace of anguish:baja,0.0222,0.8654,8.6283,45
+Dragon warhammer:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0222,0.8654,8.6283,45
+Bandos godsword:baja + Primordial crystal:baja,Primordial boots:baja,0.0222,0.8654,8.6283,45
+Armadyl chainskirt:baja + Tormented bracelet:baja,Armadyl chestplate:baja,0.0222,0.8654,8.6283,45
+Armadyl chainskirt:sube + Primordial boots:sube,Armadyl chestplate:sube,0.0222,0.8654,8.6283,45
+Amulet of torture:sube + Ring of suffering:sube,Necklace of anguish:sube,0.0568,0.8647,8.6211,115
+Armadyl chestplate:baja + Justiciar armour set:baja,Armadyl chainskirt:baja,0.0252,0.8644,8.6185,51
+Armadyl chestplate:baja + Dragon claws:baja,Armadyl chainskirt:baja,0.0252,0.8644,8.6185,51
+Ring of suffering:baja + Saradomin godsword:baja,Amulet of torture:baja,0.0252,0.8644,8.6185,51
+Primordial boots:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0252,0.8644,8.6185,51
+Dragonfire ward:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0252,0.8644,8.6185,51
+Basilisk jaw:baja + Primordial crystal:baja,Primordial boots:baja,0.0252,0.8644,8.6185,51
+Amulet of torture:baja + Imbued heart:baja,Zenyte shard:baja,0.0242,0.8596,8.6135,49
+Bow of Faerdhinen (inactive):baja + Crystal armour seed:baja,Enhanced crystal weapon seed:baja,0.0287,0.8169,8.6115,58
+Necklace of anguish:baja + Saradomin godsword:baja,Amulet of torture:baja,0.0282,0.8636,8.6108,57
+Dragon hunter lance:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0282,0.8636,8.6108,57
+Inquisitor's mace:sube + Inquisitor's plateskirt:sube,Inquisitor's armour set:sube,0.0311,0.863,8.6046,63
+Amulet of torture:sube + Zenyte shard:sube,Necklace of anguish:sube,0.0623,0.863,8.6046,126
+Ghrazi rapier:baja + Necklace of anguish:baja,Tormented bracelet:baja,0.0217,0.8627,8.602,44
+Elysian spirit shield:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0217,0.8627,8.602,44
+Bandos hilt:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0217,0.8627,8.602,44
+Amulet of torture:baja + Ancestral robes set:baja,Necklace of anguish:baja,0.0217,0.8627,8.602,44
+Dragon claws:baja + Zenyte shard:baja,Ring of suffering:baja,0.0217,0.8627,8.602,44
+Grimy ranarr weed:baja + Ranarr potion (unf):baja,Ranarr weed:baja,0.0435,0.8627,8.602,88
+Justiciar armour set:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0247,0.8621,8.5952,50
+Bandos tassets:baja + Ring of suffering:baja,Amulet of torture:baja,0.0247,0.8621,8.5952,50
+Armadyl chainskirt:baja + Necklace of anguish:baja,Armadyl chestplate:baja,0.0247,0.8621,8.5952,50
+Dragon hunter lance:baja + Zenyte shard:baja,Amulet of torture:baja,0.0277,0.8615,8.5899,56
+Pegasian boots:baja + Ring of suffering:baja,Amulet of torture:baja,0.0277,0.8615,8.5899,56
+Amulet of torture:sube + Ring of suffering:sube,Zenyte shard:sube,0.0563,0.8571,8.5884,114
+Dragonfire shield:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0212,0.86,8.5746,43
+Ghrazi rapier:baja + Ring of suffering:baja,Amulet of torture:baja,0.0212,0.86,8.5746,43
+Ancestral robe bottom:baja + Tormented bracelet:baja,Ancestral robes set:baja,0.0212,0.86,8.5746,43
+Armadyl chainskirt:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0212,0.86,8.5746,43
+Necklace of anguish:baja + Toxic blowpipe (empty):baja,Ring of suffering:baja,0.0212,0.86,8.5746,43
+Tormented bracelet:baja + Zamorakian spear:baja,Necklace of anguish:baja,0.0212,0.86,8.5746,43
+Tormented bracelet:baja + Zamorakian spear:baja,Amulet of torture:baja,0.0212,0.86,8.5746,43
+Ancestral robe top:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0242,0.8596,8.5711,49
+Justiciar faceguard:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0242,0.8596,8.5711,49
+Bandos godsword:baja + Ranger boots:baja,Pegasian boots:baja,0.0242,0.8596,8.5711,49
+Amulet of torture:sube + Primordial crystal:sube,Necklace of anguish:sube,0.0242,0.8596,8.5711,49
+Armadyl chainskirt:sube + Pegasian boots:sube,Armadyl chestplate:sube,0.0242,0.8596,8.5711,49
+Dragon hunter lance:baja + Zamorakian spear:baja,Zamorakian hasta:baja,0.0242,0.8596,8.5711,49
+Ghrazi rapier:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0272,0.8594,8.5683,55
+Dragon bolts (unf):sube + Ruby dragon bolts (e):sube,Dragon bolts:sube,0.0301,0.8592,8.5662,61
+Necklace of anguish:baja + Ranger boots:baja,Zenyte shard:baja,0.0232,0.8545,8.5624,47
+Amulet of torture:sube + Bandos tassets:sube,Zenyte shard:sube,0.0203,0.8542,8.5586,41
+Amulet of torture:baja + Eternal boots:baja,Tormented bracelet:baja,0.0208,0.8571,8.5461,42
+Necklace of anguish:baja + Zamorak godsword:baja,Amulet of torture:baja,0.0208,0.8571,8.5461,42
+Ahrim's robeskirt:baja + Amulet of torture:baja,Necklace of anguish:baja,0.0208,0.8571,8.5461,42
+Spectral spirit shield:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0237,0.8571,8.5461,48
+Dragon warhammer:sube + Ring of suffering:sube,Necklace of anguish:sube,0.0208,0.8571,8.5461,42
+Ahrim's robeskirt:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0208,0.8571,8.5461,42
+Zamorakian spear:baja + Zenyte shard:baja,Amulet of torture:baja,0.0208,0.8571,8.5461,42
+Zamorakian spear:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0208,0.8571,8.5461,42
+Armadyl chestplate:baja + Primordial boots:baja,Armadyl chainskirt:baja,0.0208,0.8571,8.5461,42
+Ancestral robes set:baja + Primordial boots:baja,Ancestral robe bottom:baja,0.0237,0.8571,8.5461,48
+Armadyl chestplate:baja + Primordial crystal:baja,Armadyl chainskirt:baja,0.0208,0.8571,8.5461,42
+Ancestral robe top:baja + Primordial crystal:baja,Primordial boots:baja,0.0208,0.8571,8.5461,42
+Dragon hunter lance:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.0237,0.8571,8.5461,48
+Armadyl chainskirt:sube + Primordial crystal:sube,Armadyl chestplate:sube,0.0208,0.8571,8.5461,42
+Armadyl chainskirt:sube + Primordial crystal:sube,Primordial boots:sube,0.0208,0.8571,8.5461,42
+Necklace of anguish:sube + Primordial boots:sube,Amulet of torture:sube,0.0208,0.8571,8.5461,42
+Basilisk jaw:sube + Necklace of anguish:sube,Amulet of torture:sube,0.0208,0.8571,8.5461,42
+Pegasian boots:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0257,0.8525,8.5415,52
+Dragon hunter lance:baja + Ranger boots:baja,Hydra's claw:baja,0.0217,0.8302,8.5295,44
+Kodai wand:baja + Spectral spirit shield:baja,Kodai insignia:baja,0.0227,0.7077,8.526,46
+Dragon bolts (unf):baja + Ruby dragon bolts (e):baja,Ruby dragon bolts:baja,0.0292,0.8551,8.5255,59
+Ancestral robe bottom:baja + Armadyl chestplate:baja,Ancestral robes set:baja,0.0262,0.8548,8.5231,53
+Amulet of torture:baja + Dragon claws:baja,Necklace of anguish:baja,0.0232,0.8545,8.5202,47
+Ancestral robe bottom:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0232,0.8545,8.5202,47
+Zamorakian hasta:baja + Zenyte shard:baja,Amulet of torture:baja,0.0232,0.8545,8.5202,47
+Ahrim's robetop:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0232,0.8545,8.5202,47
+Ahrim's robetop:baja + Zenyte shard:baja,Amulet of torture:baja,0.0232,0.8545,8.5202,47
+Kodai wand:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0232,0.8545,8.5202,47
+Ancestral robe top:baja + Armadyl crossbow:baja,Ancestral robes set:baja,0.0232,0.8545,8.5202,47
+Hydra's claw:baja + Necklace of anguish:baja,Zenyte shard:baja,0.0252,0.85,8.5168,51
+Armadyl chainskirt:baja + Dragonfire shield:baja,Armadyl chestplate:baja,0.0203,0.8542,8.5164,41
+Inquisitor's plateskirt:baja + Justiciar armour set:baja,Inquisitor's armour set:baja,0.0203,0.8542,8.5164,41
+Ring of suffering:baja + Zamorak godsword:baja,Amulet of torture:baja,0.0203,0.8542,8.5164,41
+Abyssal bludgeon:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0203,0.8542,8.5164,41
+Abyssal bludgeon:baja + Amulet of torture:baja,Tormented bracelet:baja,0.0203,0.8542,8.5164,41
+Armadyl chainskirt:baja + Bandos hilt:baja,Armadyl chestplate:baja,0.0203,0.8542,8.5164,41
+Tormented bracelet:baja + Toxic staff (uncharged):baja,Necklace of anguish:baja,0.0203,0.8542,8.5164,41
+Sanguinesti staff (uncharged):baja + Zenyte shard:baja,Tormented bracelet:baja,0.0203,0.8542,8.5164,41
+Ghrazi rapier:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0203,0.8542,8.5164,41
+Armadyl helmet:baja + Dragon hunter lance:baja,Armadyl chainskirt:baja,0.0203,0.8542,8.5164,41
+Ancestral robe top:sube + Primordial crystal:sube,Ancestral robes set:sube,0.0203,0.8542,8.5164,41
+Bandos chestplate:sube + Hydra's claw:sube,Dragon hunter lance:sube,0.0203,0.8542,8.5164,41
+Bandos tassets:sube + Necklace of anguish:sube,Tormented bracelet:sube,0.0203,0.8542,8.5164,41
+Amulet of torture:sube + Uncharged toxic trident:sube,Necklace of anguish:sube,0.0203,0.8542,8.5164,41
+Bow of Faerdhinen (inactive):baja + Zenyte shard:baja,Ring of suffering:baja,0.0203,0.8542,8.5164,41
+Nihil horn:sube,Zaryte crossbow:sube,0.0529,0.7279,8.5159,107
+Toxic blowpipe (empty):baja + Uncharged toxic trident:baja,Zulrah's scales:baja,0.0287,0.8529,8.5042,58
+Bandos godsword:baja + Necklace of anguish:baja,Tormented bracelet:baja,0.0287,0.8529,8.5042,58
+Dragonfire ward:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0257,0.8525,8.4994,52
+Primordial boots:baja + Ring of suffering:baja,Amulet of torture:baja,0.0257,0.8525,8.4994,52
+Dragon hunter lance:baja + Justiciar faceguard:baja,Hydra's claw:baja,0.0212,0.8269,8.4959,43
+Imbued heart:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0227,0.8519,8.4933,46
+Armadyl chestplate:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0227,0.8519,8.4933,46
+Bandos hilt:baja + Dragon hunter lance:baja,Bandos godsword:baja,0.0227,0.8519,8.4933,46
+Tormented bracelet:baja + Zamorakian hasta:baja,Necklace of anguish:baja,0.0227,0.8519,8.4933,46
+Justiciar faceguard:baja + Zenyte shard:baja,Amulet of torture:baja,0.0227,0.8519,8.4933,46
+Ancestral robes set:baja + Primordial crystal:baja,Primordial boots:baja,0.0227,0.8519,8.4933,46
+Dragon hunter crossbow:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0227,0.8519,8.4933,46
+Dragon hunter crossbow:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0227,0.8519,8.4933,46
+Ranger boots:baja + Tormented bracelet:baja,Pegasian boots:baja,0.0227,0.8519,8.4933,46
+Ranger boots:baja + Ring of suffering:baja,Amulet of torture:baja,0.0227,0.8519,8.4933,46
+Ranger boots:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0227,0.8519,8.4933,46
+Armadyl chainskirt:sube + Ranger boots:sube,Armadyl chestplate:sube,0.0227,0.8519,8.4933,46
+Ancestral robe bottom:baja + Sanguinesti staff (uncharged):baja,Ancestral robes set:baja,0.0282,0.8507,8.4823,57
+Ancestral robes set:baja + Armadyl chainskirt:baja,Armadyl chestplate:baja,0.0282,0.8507,8.4823,57
+Armadyl chainskirt:baja + Imbued heart:baja,Armadyl chestplate:baja,0.0252,0.85,8.4749,51
+Hydra's claw:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0252,0.85,8.4749,51
+Amulet of torture:baja + Zamorakian hasta:baja,Necklace of anguish:baja,0.0252,0.85,8.4749,51
+Bandos chestplate:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0252,0.85,8.4749,51
+Ghrazi rapier:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0222,0.8491,8.4655,45
+Hydra's claw:baja + Inquisitor's armour set:baja,Dragon hunter lance:baja,0.0222,0.8491,8.4655,45
+Ancestral robe bottom:baja + Elysian spirit shield:baja,Ancestral robes set:baja,0.0222,0.8491,8.4655,45
+Amulet of torture:baja + Twisted buckler:baja,Tormented bracelet:baja,0.0222,0.8491,8.4655,45
+Ancestral robe top:baja + Tormented bracelet:baja,Ancestral robes set:baja,0.0222,0.8491,8.4655,45
+Amulet of torture:baja + Armadyl chainskirt:baja,Necklace of anguish:baja,0.0222,0.8491,8.4655,45
+Armadyl chestplate:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0222,0.8491,8.4655,45
+Dragon hunter crossbow:baja + Primordial crystal:baja,Primordial boots:baja,0.0222,0.8491,8.4655,45
+Imbued heart:baja + Primordial crystal:baja,Primordial boots:baja,0.0222,0.8491,8.4655,45
+Amulet of torture:baja + Armadyl chestplate:baja,Tormented bracelet:baja,0.0222,0.8491,8.4655,45
+Amulet of torture:baja + Armadyl chestplate:baja,Armadyl chainskirt:baja,0.0222,0.8491,8.4655,45
+Primordial crystal:sube + Zenyte shard:sube,Amulet of torture:sube,0.0222,0.8491,8.4655,45
+Primordial crystal:sube + Zenyte shard:sube,Necklace of anguish:sube,0.0222,0.8491,8.4655,45
+Justiciar armour set:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0242,0.8448,8.465,49
+Pegasian boots:baja + Zenyte shard:baja,Amulet of torture:baja,0.0277,0.8485,8.4598,56
+Dragon claws:baja + Primordial crystal:baja,Primordial boots:baja,0.0277,0.8485,8.4598,56
+Dragon hunter crossbow:sube + Hydra's claw:sube,Dragon hunter lance:sube,0.0277,0.8485,8.4598,56
+Masori body:baja,Masori armour set (f):baja,0.0464,0.6267,8.4558,94
+Primordial crystal:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0267,0.8438,8.4542,54
+Bandos chestplate:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0247,0.8475,8.4495,50
+Primordial boots:baja + Zenyte shard:baja,Amulet of torture:baja,0.0247,0.8475,8.4495,50
+Bandos tassets:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0247,0.8475,8.4495,50
+Dragonfire ward:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0247,0.8475,8.4495,50
+Dragonfire ward:baja + Zenyte shard:baja,Amulet of torture:baja,0.0247,0.8475,8.4495,50
+Justiciar armour set:baja + Zenyte shard:baja,Amulet of torture:baja,0.0247,0.8475,8.4495,50
+Amulet of torture:sube + Bandos chestplate:sube,Zenyte shard:sube,0.0212,0.8431,8.4481,43
+Amulet of torture:baja + Dragon hunter crossbow:baja,Zenyte shard:baja,0.0237,0.8421,8.4377,48
+Dragonfire shield:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0217,0.8462,8.4365,44
+Armadyl chestplate:sube + Bandos chestplate:sube,Armadyl chainskirt:sube,0.0217,0.8462,8.4365,44
+Bandos hilt:baja + Necklace of anguish:baja,Ring of suffering:baja,0.0217,0.8462,8.4365,44
+Armadyl chainskirt:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0217,0.8462,8.4365,44
+Pegasian boots:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0272,0.8462,8.4365,55
+Dragon warhammer:baja + Necklace of anguish:baja,Ring of suffering:baja,0.0217,0.8462,8.4365,44
+Primordial crystal:baja + Zamorakian hasta:baja,Primordial boots:baja,0.0217,0.8462,8.4365,44
+Dinh's bulwark:baja + Justiciar armour set:baja,Justiciar faceguard:baja,0.0217,0.8462,8.4365,44
+Brimstone ring:sube + Primordial crystal:sube,Primordial boots:sube,0.0217,0.8462,8.4365,44
+Enhanced crystal weapon seed:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0217,0.8462,8.4365,44
+Dragon bolts (unf):sube + Ruby dragon bolts (e):sube,Ruby dragon bolts:sube,0.0296,0.8451,8.4257,60
+Dragon claws:baja + Necklace of anguish:baja,Ring of suffering:baja,0.0242,0.8448,8.4233,49
+Hydra's claw:baja + Imbued heart:baja,Dragon hunter lance:baja,0.0242,0.8448,8.4233,49
+Bandos hilt:baja + Dragon warhammer:baja,Bandos godsword:baja,0.0242,0.8448,8.4233,49
+Ancestral robe bottom:baja + Armadyl chainskirt:baja,Ancestral robes set:baja,0.0242,0.8448,8.4233,49
+Spectral spirit shield:baja + Zenyte shard:baja,Amulet of torture:baja,0.0242,0.8448,8.4233,49
+Ancestral robe bottom:baja + Arcane spirit shield:baja,Ancestral robes set:baja,0.0242,0.8448,8.4233,49
+Ancestral robe bottom:baja + Kodai wand:baja,Ancestral robes set:baja,0.0242,0.8448,8.4233,49
+Ring of suffering:sube + Tormented bracelet:sube,Zenyte shard:sube,0.0573,0.8406,8.4224,116
+Primordial crystal:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0267,0.8438,8.4126,54
+Primordial crystal:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0267,0.8438,8.4126,54
+Imbued heart:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0232,0.8393,8.4095,47
+Armadyl chestplate:baja + Inquisitor's mace:baja,Armadyl chainskirt:baja,0.0212,0.8431,8.4065,43
+Ghrazi rapier:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0212,0.8431,8.4065,43
+Inquisitor's armour set:baja + Sanguinesti staff (uncharged):baja,Inquisitor's plateskirt:baja,0.0212,0.8431,8.4065,43
+Dragon hunter crossbow:baja + Zamorakian hasta:baja,Dragon hunter lance:baja,0.0212,0.8431,8.4065,43
+Amulet of torture:baja + Ancestral robes set:baja,Tormented bracelet:baja,0.0212,0.8431,8.4065,43
+Dragon claws:baja + Zenyte shard:baja,Amulet of torture:baja,0.0212,0.8431,8.4065,43
+Justiciar legguards:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0212,0.8431,8.4065,43
+Armadyl chestplate:sube + Armadyl crossbow:sube,Armadyl chainskirt:sube,0.0212,0.8431,8.4065,43
+Justiciar chestguard:baja + Ranger boots:baja,Pegasian boots:baja,0.0212,0.8431,8.4065,43
+Amulet of torture:sube + Bandos chestplate:sube,Necklace of anguish:sube,0.0212,0.8431,8.4065,43
+Dragon claws:baja + Dragon hunter lance:baja,Hydra's claw:baja,0.0222,0.8182,8.4061,45
+Ancestral robe top:baja + Armadyl chestplate:baja,Ancestral robes set:baja,0.0292,0.8429,8.4037,59
+Armadyl chestplate:baja + Ghrazi rapier:baja,Armadyl chainskirt:baja,0.0237,0.8421,8.3962,48
+Hydra's claw:baja + Pegasian boots:baja,Dragon hunter lance:baja,0.0237,0.8421,8.3962,48
+Basilisk jaw:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0237,0.8421,8.3962,48
+Amulet of torture:baja + Basilisk jaw:baja,Necklace of anguish:baja,0.0237,0.8421,8.3962,48
+Dragon hunter crossbow:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0237,0.8421,8.3962,48
+Ancestral robe bottom:baja + Primordial crystal:baja,Primordial boots:baja,0.0237,0.8421,8.3962,48
+Armadyl chestplate:baja + Twisted buckler:baja,Armadyl chainskirt:baja,0.0262,0.8413,8.3878,53
+Amulet of torture:baja + Eternal boots:baja,Zenyte shard:baja,0.0203,0.8367,8.3839,41
+Amulet of torture:baja + Justiciar legguards:baja,Zenyte shard:baja,0.0203,0.8367,8.3839,41
+Necklace of anguish:sube + Primordial boots:sube,Zenyte shard:sube,0.0203,0.8367,8.3839,41
+Bandos godsword:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0287,0.8406,8.381,58
+Ring of suffering:sube + Tormented bracelet:sube,Necklace of anguish:sube,0.0573,0.8406,8.381,116
+Ahrim's robetop:baja + Necklace of anguish:baja,Zenyte shard:baja,0.0227,0.8364,8.3802,46
+Armadyl chainskirt:baja + Justiciar legguards:baja,Justiciar armour set:baja,0.0208,0.84,8.3752,42
+Ghrazi rapier:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0208,0.84,8.3752,42
+Ghrazi rapier:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0208,0.84,8.3752,42
+Hydra's claw:baja + Primordial crystal:baja,Dragon hunter lance:baja,0.0208,0.84,8.3752,42
+Dragon hunter crossbow:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.0208,0.84,8.3752,42
+Justiciar chestguard:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0208,0.84,8.3752,42
+Bandos godsword:baja + Justiciar chestguard:baja,Justiciar armour set:baja,0.0208,0.84,8.3752,42
+Amulet of torture:baja + Kodai insignia:baja,Ring of suffering:baja,0.0208,0.84,8.3752,42
+Imbued heart:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0232,0.8393,8.3681,47
+Armadyl chestplate:baja + Saradomin godsword:baja,Armadyl chainskirt:baja,0.0232,0.8393,8.3681,47
+Inquisitor's plateskirt:baja + Kodai wand:baja,Inquisitor's armour set:baja,0.0232,0.8393,8.3681,47
+Justiciar faceguard:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0232,0.8393,8.3681,47
+Amulet of torture:baja + Sanguinesti staff (uncharged):baja,Necklace of anguish:baja,0.0232,0.8393,8.3681,47
+Ranger boots:baja + Zenyte shard:baja,Pegasian boots:baja,0.0232,0.8393,8.3681,47
+Ranger boots:baja + Zenyte shard:baja,Amulet of torture:baja,0.0232,0.8393,8.3681,47
+Spectral spirit shield:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0232,0.8393,8.3681,47
+Ancestral robes set:baja + Pegasian boots:baja,Ancestral robe top:baja,0.0232,0.8393,8.3681,47
+Dragon hunter crossbow:baja + Kodai wand:baja,Kodai insignia:baja,0.0247,0.6944,8.3664,50
+Masori body:baja,Masori chaps:baja,0.0459,0.62,8.3659,93
+Masori chaps (f):baja,Masori body (f):baja,0.0459,0.62,8.3659,93
+Amulet of torture:baja + Dragonfire ward:baja,Tormented bracelet:baja,0.0257,0.8387,8.3623,52
+Amulet of torture:baja + Spectral spirit shield:baja,Necklace of anguish:baja,0.0257,0.8387,8.3623,52
+Bandos godsword:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0257,0.8387,8.3623,52
+Bandos godsword:baja + Zenyte shard:baja,Amulet of torture:baja,0.0257,0.8387,8.3623,52
+Armadyl chainskirt:baja + Ranger boots:baja,Armadyl chestplate:baja,0.0257,0.8387,8.3623,52
+Bandos godsword:baja + Necklace of anguish:baja,Ring of suffering:baja,0.0282,0.8382,8.3576,57
+Bandos godsword:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0282,0.8382,8.3576,57
+Dragon hunter lance:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0282,0.8382,8.3576,57
+Justiciar chestguard:sube + Justiciar legguards:sube,Justiciar armour set:sube,0.0306,0.8378,8.3536,62
+Dragon hunter crossbow:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0222,0.8333,8.3498,45
+Ahrim's armour set:baja + Necklace of anguish:baja,Zenyte shard:baja,0.0222,0.8333,8.3498,45
+Harmonised orb:baja + Inquisitor's hauberk:baja,Inquisitor's plateskirt:baja,0.0203,0.8367,8.3426,41
+Abyssal bludgeon:baja + Bandos chestplate:baja,Bandos tassets:baja,0.0203,0.8367,8.3426,41
+Amulet of torture:baja + Archers ring:baja,Ring of suffering:baja,0.0203,0.8367,8.3426,41
+Armadyl godsword:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0203,0.8367,8.3426,41
+Ahrim's robeskirt:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0203,0.8367,8.3426,41
+Armadyl godsword:baja + Zenyte shard:baja,Amulet of torture:baja,0.0203,0.8367,8.3426,41
+Ancestral robes set:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0203,0.8367,8.3426,41
+Zamorakian spear:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0203,0.8367,8.3426,41
+Bandos godsword:sube + Zenyte shard:sube,Amulet of torture:sube,0.0203,0.8367,8.3426,41
+Primordial boots:sube + Zenyte shard:sube,Amulet of torture:sube,0.0203,0.8367,8.3426,41
+Amulet of torture:baja + Bandos hilt:baja,Bandos godsword:baja,0.0227,0.8364,8.3389,46
+Ancestral robe bottom:baja + Bandos tassets:baja,Ancestral robes set:baja,0.0227,0.8364,8.3389,46
+Armadyl chainskirt:baja + Justiciar chestguard:baja,Armadyl chestplate:baja,0.0227,0.8364,8.3389,46
+Bandos godsword:baja + Dragon hunter lance:baja,Hydra's claw:baja,0.0277,0.8116,8.3384,56
+Armadyl chestplate:baja + Bandos godsword:baja,Armadyl chainskirt:baja,0.0252,0.8361,8.3359,51
+Ancestral robe bottom:baja + Twisted bow:baja,Ancestral robes set:baja,0.0252,0.8361,8.3359,51
+Pegasian boots:sube + Primordial crystal:sube,Ranger boots:sube,0.0252,0.8361,8.3359,51
+Armadyl chestplate:sube + Ranger boots:sube,Pegasian boots:sube,0.0252,0.8361,8.3359,51
+Bandos godsword:baja + Justiciar armour set:baja,Bandos hilt:baja,0.0212,0.7288,8.334,43
+Ancestral robe top:baja + Armadyl chainskirt:baja,Ancestral robes set:baja,0.0277,0.8358,8.3335,56
+Ancestral robe top:baja + Armadyl chainskirt:baja,Armadyl chestplate:baja,0.0277,0.8358,8.3335,56
+Dragon hunter lance:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0277,0.8358,8.3335,56
+Ring of suffering:baja + Saradomin godsword:baja,Zenyte shard:baja,0.0242,0.8305,8.3215,49
+Justiciar chestguard:baja + Justiciar legguards:baja,Justiciar armour set:baja,0.0346,0.8333,8.3087,70
+Ancestral robe bottom:baja + Dragon claws:baja,Ancestral robes set:baja,0.0222,0.8333,8.3087,45
+Hydra's claw:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0247,0.8333,8.3087,50
+Hydra's claw:baja + Ring of suffering:baja,Amulet of torture:baja,0.0247,0.8333,8.3087,50
+Hydra's claw:baja + Tormented bracelet:baja,Dragon hunter lance:baja,0.0247,0.8333,8.3087,50
+Bandos hilt:baja + Tormented bracelet:baja,Bandos godsword:baja,0.0222,0.8333,8.3087,45
+Necklace of anguish:baja + Primordial boots:baja,Ring of suffering:baja,0.0247,0.8333,8.3087,50
+Ahrim's armour set:baja + Necklace of anguish:baja,Tormented bracelet:baja,0.0222,0.8333,8.3087,45
+Ranger boots:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0222,0.8333,8.3087,45
+Armadyl crossbow:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0222,0.8333,8.3087,45
+Armadyl crossbow:baja + Zenyte shard:baja,Amulet of torture:baja,0.0222,0.8333,8.3087,45
+Twisted buckler:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0222,0.8333,8.3087,45
+Saradomin godsword:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0247,0.8333,8.3087,50
+Justiciar faceguard:baja + Zenyte shard:baja,Justiciar armour set:baja,0.0222,0.8333,8.3087,45
+Ancestral robe top:baja + Arcane spirit shield:baja,Ancestral robes set:baja,0.0247,0.8333,8.3087,50
+Ancestral robes set:baja + Primordial crystal:baja,Ancestral robe bottom:baja,0.0222,0.8333,8.3087,45
+Inquisitor's great helm:baja + Inquisitor's mace:baja,Inquisitor's armour set:baja,0.0321,0.8333,8.3087,65
+Armadyl chainskirt:sube + Ranger boots:sube,Pegasian boots:sube,0.0222,0.8333,8.3087,45
+Primordial crystal:baja + Ring of suffering:baja,Zenyte shard:baja,0.0262,0.8281,8.2976,53
+Primordial boots:baja + Twisted buckler:baja,Primordial crystal:baja,0.0212,0.8269,8.2856,43
+Armadyl chestplate:baja + Armadyl crossbow:baja,Armadyl chainskirt:baja,0.0292,0.831,8.2853,59
+Dragon hunter lance:baja + Zenyte shard:baja,Ring of suffering:baja,0.0267,0.8308,8.2831,54
+Dragon hunter lance:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0267,0.8308,8.2831,54
+Necklace of anguish:baja + Primordial crystal:baja,Amulet of torture:baja,0.0267,0.8308,8.2831,54
+Bandos tassets:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0267,0.8308,8.2831,54
+Armadyl chestplate:baja + Ranger boots:baja,Pegasian boots:baja,0.0267,0.8308,8.2831,54
+Dragon claws:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0242,0.8305,8.2805,49
+Armadyl chestplate:baja + Sanguinesti staff (uncharged):baja,Armadyl chainskirt:baja,0.0242,0.8305,8.2805,49
+Ring of suffering:baja + Saradomin godsword:baja,Tormented bracelet:baja,0.0242,0.8305,8.2805,49
+Primordial boots:baja + Zenyte shard:baja,Ring of suffering:baja,0.0242,0.8305,8.2805,49
+Bandos tassets:baja + Zenyte shard:baja,Amulet of torture:baja,0.0242,0.8305,8.2805,49
+Justiciar armour set:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0242,0.8305,8.2805,49
+Amulet of torture:baja + Ranger boots:baja,Pegasian boots:baja,0.0242,0.8305,8.2805,49
+Dragon hunter lance:baja + Justiciar chestguard:baja,Justiciar armour set:baja,0.0242,0.8305,8.2805,49
+Bandos godsword:baja + Dragonfire ward:baja,Bandos hilt:baja,0.0208,0.7241,8.2805,42
+Armadyl chainskirt:baja + Elysian spirit shield:baja,Armadyl chestplate:baja,0.0217,0.8302,8.2773,44
+Elysian spirit shield:baja + Ring of suffering:baja,Amulet of torture:baja,0.0217,0.8302,8.2773,44
+Bandos hilt:baja + Bandos tassets:baja,Bandos chestplate:baja,0.0217,0.8302,8.2773,44
+Primordial crystal:sube + Zenyte shard:sube,Ring of suffering:sube,0.0217,0.8302,8.2773,44
+Masori chaps:baja,Masori armour set (f):baja,0.0455,0.6133,8.2759,92
+Primordial crystal:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0262,0.8281,8.2568,53
+Primordial crystal:baja + Ring of suffering:baja,Amulet of torture:baja,0.0262,0.8281,8.2568,53
+Primordial crystal:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0262,0.8281,8.2568,53
+Imbued heart:baja + Ring of suffering:baja,Zenyte shard:baja,0.0208,0.8235,8.2516,42
+Elysian spirit shield:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0208,0.8235,8.2516,42
+Hydra's claw:baja + Justiciar armour set:baja,Dragon hunter lance:baja,0.0237,0.8276,8.2514,48
+Armadyl chestplate:baja + Armadyl helmet:baja,Armadyl chainskirt:baja,0.0356,0.8276,8.2514,72
+Bandos tassets:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0237,0.8276,8.2514,48
+Armadyl crossbow:baja + Ring of suffering:baja,Amulet of torture:baja,0.0237,0.8276,8.2514,48
+Armadyl crossbow:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0237,0.8276,8.2514,48
+Ancestral robe bottom:baja + Armadyl chainskirt:baja,Armadyl chestplate:baja,0.0237,0.8276,8.2514,48
+Ancestral robes set:baja + Dragon hunter lance:baja,Hydra's claw:baja,0.0262,0.803,8.2504,53
+Bandos hilt:baja + Necklace of anguish:baja,Tormented bracelet:baja,0.0212,0.8269,8.2448,43
+Dragon warhammer:baja + Necklace of anguish:baja,Tormented bracelet:baja,0.0212,0.8269,8.2448,43
+Bandos tassets:sube + Zenyte shard:sube,Tormented bracelet:sube,0.0212,0.8269,8.2448,43
+Bandos tassets:sube + Ring of suffering:sube,Tormented bracelet:sube,0.0212,0.8269,8.2448,43
+Dragon bolts (unf):baja + Ruby dragon bolts (e):baja,Dragon bolts:baja,0.0282,0.8261,8.2365,57
+Dragon claws:baja + Kodai wand:baja,Kodai insignia:baja,0.0212,0.6825,8.223,43
+Armadyl chainskirt:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0232,0.8246,8.2212,47
+Crushed nest:baja + Toadflax:baja,Bird nest (empty):baja,0.0232,0.8246,8.2212,47
+Bandos hilt:baja + Dragon hunter crossbow:baja,Bandos godsword:baja,0.0232,0.8246,8.2212,47
+Basilisk jaw:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0232,0.8246,8.2212,47
+Imbued heart:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0208,0.8235,8.211,42
+Imbued heart:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0208,0.8235,8.211,42
+Imbued heart:baja + Ring of suffering:baja,Amulet of torture:baja,0.0208,0.8235,8.211,42
+Elysian spirit shield:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0208,0.8235,8.211,42
+Justiciar armour set:baja + Twisted buckler:baja,Justiciar faceguard:baja,0.0208,0.8235,8.211,42
+Amulet of torture:baja + Toxic staff (uncharged):baja,Necklace of anguish:baja,0.0208,0.8235,8.211,42
+Justiciar chestguard:baja + Ranger boots:baja,Justiciar armour set:baja,0.0208,0.8235,8.211,42
+Dragonfire ward:baja + Kodai insignia:baja,Kodai wand:baja,0.0208,0.8235,8.211,42
+Bandos chestplate:sube + Ring of suffering:sube,Tormented bracelet:sube,0.0208,0.8235,8.211,42
+Dragon warhammer:baja + Hydra's claw:baja,Dragon hunter lance:baja,0.0252,0.8226,8.2015,51
+Amulet of torture:baja + Dragonfire ward:baja,Necklace of anguish:baja,0.0252,0.8226,8.2015,51
+Dragonfire ward:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0252,0.8226,8.2015,51
+Bandos godsword:baja + Zenyte shard:baja,Ring of suffering:baja,0.0252,0.8226,8.2015,51
+Bandos godsword:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0252,0.8226,8.2015,51
+Amulet of torture:baja + Sanguinesti staff (uncharged):baja,Tormented bracelet:baja,0.0227,0.8214,8.19,46
+Spectral spirit shield:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0227,0.8214,8.19,46
+Primordial crystal:sube + Tormented bracelet:sube,Necklace of anguish:sube,0.0227,0.8214,8.19,46
+Dragon hunter lance:baja + Saradomin godsword:baja,Hydra's claw:baja,0.0272,0.7971,8.1895,55
+Dragon hunter lance:baja + Ring of suffering:baja,Amulet of torture:baja,0.0272,0.8209,8.1847,55
+Hydra's claw:baja + Ring of suffering:baja,Zenyte shard:baja,0.0242,0.8167,8.1828,49
+Dragonfire shield:baja + Ring of suffering:baja,Amulet of torture:baja,0.0203,0.82,8.1758,41
+Brimstone ring:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0203,0.82,8.1758,41
+Amulet of torture:baja + Justiciar armour set:baja,Necklace of anguish:baja,0.0247,0.8197,8.1725,50
+Bird nest (empty):sube + Grimy toadflax:sube,Crushed nest:sube,0.0247,0.8197,8.1725,50
+Dragon warhammer:baja + Primordial crystal:baja,Primordial boots:baja,0.0247,0.8197,8.1725,50
+Pegasian boots:baja + Ring of suffering:baja,Zenyte shard:baja,0.0262,0.8154,8.17,53
+Imbued heart:baja + Necklace of anguish:baja,Zenyte shard:baja,0.0217,0.8148,8.1643,44
+Ranger boots:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0217,0.8148,8.1643,44
+Bandos chestplate:sube + Tormented bracelet:sube,Zenyte shard:sube,0.0217,0.8148,8.1643,44
+Amulet of torture:baja + Dragon claws:baja,Tormented bracelet:baja,0.0222,0.8182,8.1576,45
+Ahrim's armour set:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0222,0.8182,8.1576,45
+Ahrim's robetop:baja + Necklace of anguish:baja,Ring of suffering:baja,0.0222,0.8182,8.1576,45
+Armadyl chestplate:baja + Twisted bow:baja,Armadyl chainskirt:baja,0.0222,0.8182,8.1576,45
+Justiciar armour set:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0242,0.8167,8.1425,49
+Hydra's claw:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0242,0.8167,8.1425,49
+Armadyl chestplate:baja + Spectral spirit shield:baja,Armadyl chainskirt:baja,0.0242,0.8167,8.1425,49
+Amulet of torture:baja + Kodai wand:baja,Ring of suffering:baja,0.0242,0.8167,8.1425,49
+Bandos tassets:baja + Necklace of anguish:baja,Amulet of torture:baja,0.0262,0.8154,8.1297,53
+Amulet of torture:baja + Armadyl chestplate:baja,Zenyte shard:baja,0.0212,0.8113,8.1293,43
+Serpentine helm (uncharged):baja + Uncharged toxic trident:baja,Zulrah's scales:baja,0.0371,0.8152,8.1281,75
+Armadyl chainskirt:baja + Basilisk jaw:baja,Armadyl chestplate:baja,0.0217,0.8148,8.1241,44
+Bandos hilt:baja + Spectral spirit shield:baja,Bandos godsword:baja,0.0217,0.8148,8.1241,44
+Ranger boots:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0217,0.8148,8.1241,44
+Armadyl crossbow:baja + Zenyte shard:baja,Ring of suffering:baja,0.0217,0.8148,8.1241,44
+Ahrim's armour set:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0217,0.8148,8.1241,44
+Justiciar faceguard:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0217,0.8148,8.1241,44
+Justiciar faceguard:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0217,0.8148,8.1241,44
+Kodai wand:baja + Primordial crystal:baja,Primordial boots:baja,0.0217,0.8148,8.1241,44
+Dragon hunter crossbow:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0217,0.8148,8.1241,44
+Dragon hunter crossbow:baja + Tormented bracelet:baja,Dragon hunter lance:baja,0.0217,0.8148,8.1241,44
+Ancestral robes set:baja + Twisted buckler:baja,Ancestral robe top:baja,0.0217,0.8148,8.1241,44
+Kodai insignia:baja + Saradomin godsword:baja,Kodai wand:baja,0.0217,0.8148,8.1241,44
+Primordial boots:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0237,0.8136,8.1115,48
+Dragonfire ward:baja + Zenyte shard:baja,Ring of suffering:baja,0.0237,0.8136,8.1115,48
+Armadyl crossbow:baja + Primordial crystal:baja,Primordial boots:baja,0.0237,0.8136,8.1115,48
+Dragon hunter crossbow:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0237,0.8136,8.1115,48
+Amulet of torture:sube + Ring of suffering:sube,Tormented bracelet:sube,0.0534,0.812,8.0963,108
+Masori chaps:sube,Masori armour set (f):sube,0.0445,0.6,8.096,90
+Bandos hilt:baja + Necklace of anguish:baja,Zenyte shard:baja,0.0208,0.8077,8.0929,42
+Bandos chestplate:sube + Necklace of anguish:sube,Zenyte shard:sube,0.0208,0.8077,8.0929,42
+Amulet of torture:baja + Twisted buckler:baja,Ring of suffering:baja,0.0212,0.8113,8.0892,43
+Tormented bracelet:baja + Twisted buckler:baja,Ring of suffering:baja,0.0212,0.8113,8.0892,43
+Amulet of torture:baja + Armadyl chestplate:baja,Ring of suffering:baja,0.0212,0.8113,8.0892,43
+Ahrim's robeskirt:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0212,0.8113,8.0892,43
+Armadyl chestplate:baja + Zenyte shard:baja,Ring of suffering:baja,0.0212,0.8113,8.0892,43
+Ancestral robe bottom:baja + Armadyl crossbow:baja,Ancestral robes set:baja,0.0212,0.8113,8.0892,43
+Dragon hunter lance:baja + Ranger boots:baja,Pegasian boots:baja,0.0212,0.8113,8.0892,43
+Amulet of torture:baja + Basilisk jaw:baja,Zenyte shard:baja,0.0227,0.807,8.0862,46
+Ahrim's robeskirt:sube + Ahrim's robetop:sube,Ahrim's armour set:sube,0.0296,0.8108,8.0841,60
+Hydra's claw:baja + Scythe of Vitur (uncharged):baja,Dragon hunter lance:baja,0.0232,0.8103,8.0795,47
+Bandos chestplate:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0232,0.8103,8.0795,47
+Spectral spirit shield:baja + Zenyte shard:baja,Ring of suffering:baja,0.0232,0.8103,8.0795,47
+Justiciar chestguard:baja + Pegasian boots:baja,Justiciar armour set:baja,0.0232,0.8103,8.0795,47
+Inquisitor's mace:sube + Inquisitor's plateskirt:sube,Inquisitor's hauberk:sube,0.0292,0.8082,8.0583,59
+Bandos tassets:baja + Hydra's claw:baja,Bandos chestplate:baja,0.0208,0.8077,8.0531,42
+Elysian spirit shield:baja + Justiciar chestguard:baja,Justiciar armour set:baja,0.0208,0.8077,8.0531,42
+Armadyl chestplate:baja + Justiciar faceguard:baja,Justiciar armour set:baja,0.0208,0.8077,8.0531,42
+Bandos hilt:baja + Necklace of anguish:baja,Bandos godsword:baja,0.0208,0.8077,8.0531,42
+Ahrim's armour set:baja + Amulet of torture:baja,Ring of suffering:baja,0.0208,0.8077,8.0531,42
+Armadyl chainskirt:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0208,0.8077,8.0531,42
+Spectral spirit shield:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0222,0.8036,8.0516,45
+Justiciar armour set:baja + Ranger boots:baja,Pegasian boots:baja,0.0227,0.807,8.0463,46
+Amulet of torture:baja + Basilisk jaw:baja,Tormented bracelet:baja,0.0227,0.807,8.0463,46
+Justiciar armour set:baja + Spectral spirit shield:baja,Justiciar faceguard:baja,0.0227,0.807,8.0463,46
+Crushed nest:baja + Toadflax:baja,Grimy toadflax:baja,0.0227,0.807,8.0463,46
+Ahrim's robetop:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0227,0.807,8.0463,46
+Necklace of anguish:baja + Sanguinesti staff (uncharged):baja,Ring of suffering:baja,0.0227,0.807,8.0463,46
+Amulet of torture:baja + Dragon hunter crossbow:baja,Necklace of anguish:baja,0.0227,0.807,8.0463,46
+Amulet of torture:baja + Primordial crystal:baja,Zenyte shard:baja,0.0262,0.803,8.0462,53
+Hydra's claw:baja + Zenyte shard:baja,Dragon hunter lance:baja,0.0247,0.8065,8.0407,50
+Inquisitor's hauberk:baja + Kodai wand:baja,Inquisitor's armour set:baja,0.0203,0.8039,8.0155,41
+Ancestral robes set:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0203,0.8039,8.0155,41
+Dragon claws:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0203,0.8039,8.0155,41
+Amulet of torture:baja + Justiciar chestguard:baja,Justiciar armour set:baja,0.0203,0.8039,8.0155,41
+Justiciar faceguard:baja + Tormented bracelet:baja,Justiciar armour set:baja,0.0222,0.8036,8.012,45
+Justiciar faceguard:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0222,0.8036,8.012,45
+Justiciar faceguard:baja + Ring of suffering:baja,Amulet of torture:baja,0.0222,0.8036,8.012,45
+Bandos hilt:baja + Ring of suffering:baja,Bandos godsword:baja,0.0222,0.8036,8.012,45
+Bandos chestplate:baja + Bandos hilt:baja,Bandos godsword:baja,0.0222,0.8036,8.012,45
+Sanguinesti staff (uncharged):baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0222,0.8036,8.012,45
+Armadyl chainskirt:baja + Kodai wand:baja,Armadyl chestplate:baja,0.0222,0.8036,8.012,45
+Dragon hunter lance:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0262,0.803,8.0066,53
+Dragon bolts:sube + Ruby dragon bolts (e):sube,Ruby dragon bolts:sube,0.0341,0.8023,7.9995,69
+Bandos hilt:baja + Tormented bracelet:baja,Zenyte shard:baja,0.0212,0.7963,7.9787,43
+Tormented bracelet:baja + Zamorakian hasta:baja,Zenyte shard:baja,0.0212,0.7963,7.9787,43
+Ranger boots:baja + Ring of suffering:baja,Zenyte shard:baja,0.0212,0.7963,7.9787,43
+Dragon bolts:baja + Ruby dragon bolts (e):baja,Ruby dragon bolts:baja,0.0296,0.8,7.9764,60
+Amulet of torture:baja + Bandos hilt:baja,Ring of suffering:baja,0.0217,0.8,7.9764,44
+Primordial boots:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0237,0.8,7.9764,48
+Bandos chestplate:baja + Zenyte shard:baja,Amulet of torture:baja,0.0217,0.8,7.9764,44
+Bandos chestplate:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0217,0.8,7.9764,44
+Armadyl chainskirt:baja + Dragon warhammer:baja,Armadyl chestplate:baja,0.0217,0.8,7.9764,44
+Primordial boots:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0237,0.8,7.9764,48
+Primordial boots:baja + Tormented bracelet:baja,Amulet of torture:baja,0.0237,0.8,7.9764,48
+Bandos chestplate:baja + Primordial crystal:baja,Primordial boots:baja,0.0237,0.8,7.9764,48
+Dragon hunter crossbow:baja + Ranger boots:baja,Pegasian boots:baja,0.0237,0.8,7.9764,48
+Armadyl chainskirt:baja + Justiciar chestguard:baja,Justiciar armour set:baja,0.0217,0.8,7.9764,44
+Hydra's claw:baja + Kodai wand:baja,Kodai insignia:baja,0.0232,0.662,7.9752,47
+Dragon bolts (unf):baja + Ruby dragon bolts:baja,Dragon bolts:baja,0.0351,0.7978,7.9539,71
+Inquisitor's hauberk:sube + Inquisitor's mace:sube,Inquisitor's armour set:sube,0.0292,0.7973,7.9494,59
+Bandos godsword:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0272,0.7971,7.9475,55
+Necklace of anguish:baja + Spectral spirit shield:baja,Ring of suffering:baja,0.0252,0.7969,7.9452,51
+Bird nest (empty):sube + Toadflax potion (unf):sube,Crushed nest:sube,0.0232,0.7966,7.9426,47
+Basilisk jaw:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0232,0.7966,7.9426,47
+Bandos tassets:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0232,0.7966,7.9426,47
+Primordial boots:sube + Ranger boots:sube,Pegasian boots:sube,0.0232,0.7966,7.9426,47
+Tormented bracelet:baja + Twisted buckler:baja,Zenyte shard:baja,0.0208,0.7925,7.9402,42
+Amulet of torture:baja + Twisted buckler:baja,Zenyte shard:baja,0.0208,0.7925,7.9402,42
+Ancestral robe bottom:baja + Bandos godsword:baja,Ancestral robes set:baja,0.0212,0.7963,7.9394,43
+Imbued heart:baja + Necklace of anguish:baja,Tormented bracelet:baja,0.0212,0.7963,7.9394,43
+Bandos hilt:baja + Zenyte shard:baja,Amulet of torture:baja,0.0212,0.7963,7.9394,43
+Ghrazi rapier:baja + Zamorakian hasta:baja,Dragon hunter lance:baja,0.0212,0.7963,7.9394,43
+Ahrim's armour set:baja + Necklace of anguish:baja,Ring of suffering:baja,0.0212,0.7963,7.9394,43
+Bandos godsword:baja + Bandos tassets:baja,Bandos chestplate:baja,0.0267,0.7941,7.9177,54
+Armadyl crossbow:baja + Dragon hunter lance:baja,Hydra's claw:baja,0.0232,0.7705,7.9161,47
+Bird nest (empty):baja + Grimy toadflax:baja,Toadflax:baja,0.0247,0.7937,7.9131,50
+Torva platebody (damaged):baja,Torva platelegs (damaged):baja,0.0321,0.5118,7.9077,65
+Bandos chestplate:baja + Ring of suffering:baja,Amulet of torture:baja,0.0227,0.7931,7.9076,46
+Necklace of anguish:baja + Twisted buckler:baja,Ring of suffering:baja,0.0227,0.7931,7.9076,46
+Ranger boots:baja + Sanguinesti staff (uncharged):baja,Pegasian boots:baja,0.0227,0.7931,7.9076,46
+Bandos chestplate:sube + Primordial boots:sube,Bandos tassets:sube,0.0227,0.7931,7.9076,46
+Justiciar legguards:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0208,0.7925,7.9011,42
+Ancestral robes set:baja + Necklace of anguish:baja,Tormented bracelet:baja,0.0208,0.7925,7.9011,42
+Dragon warhammer:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0208,0.7925,7.9011,42
+Ancestral robe bottom:baja + Pegasian boots:baja,Ancestral robes set:baja,0.0208,0.7925,7.9011,42
+Primordial crystal:sube + Zenyte shard:sube,Tormented bracelet:sube,0.0208,0.7925,7.9011,42
+Bandos tassets:sube + Ring of suffering:sube,Zenyte shard:sube,0.0203,0.7885,7.9002,41
+Ancestral robe bottom:baja + Sanguinesti staff (uncharged):baja,Ancestral robe top:baja,0.0262,0.791,7.8871,53
+Armadyl crossbow:baja + Ranger boots:baja,Pegasian boots:baja,0.0262,0.791,7.8871,53
+Amulet of torture:baja + Spectral spirit shield:baja,Ring of suffering:baja,0.0242,0.7903,7.8799,49
+Basilisk jaw:baja + Ring of suffering:baja,Amulet of torture:baja,0.0222,0.7895,7.8714,45
+Dragon hunter crossbow:baja + Zenyte shard:baja,Ring of suffering:baja,0.0222,0.7895,7.8714,45
+Dragon warhammer:baja + Ranger boots:baja,Pegasian boots:baja,0.0222,0.7895,7.8714,45
+Dragon warhammer:baja + Ring of suffering:baja,Amulet of torture:baja,0.0222,0.7895,7.8714,45
+Amulet of torture:baja + Dragon hunter crossbow:baja,Ring of suffering:baja,0.0222,0.7895,7.8714,45
+Amulet of torture:baja + Dragon hunter crossbow:baja,Dragon hunter lance:baja,0.0222,0.7895,7.8714,45
+Hydra's claw:baja + Inquisitor's mace:baja,Dragon hunter lance:baja,0.0203,0.7885,7.8613,41
+Armadyl helmet:baja + Ranger boots:baja,Pegasian boots:baja,0.0203,0.7885,7.8613,41
+Bandos chestplate:sube + Necklace of anguish:sube,Tormented bracelet:sube,0.0203,0.7885,7.8613,41
+Ancestral robe top:baja + Imbued heart:baja,Ancestral robe bottom:baja,0.0237,0.7869,7.8456,48
+Crushed nest:sube + Toadflax:sube,Bird nest (empty):sube,0.0237,0.7869,7.8456,48
+Amulet of torture:baja + Justiciar armour set:baja,Justiciar faceguard:baja,0.0237,0.7869,7.8456,48
+Crushed nest:baja + Grimy toadflax:baja,Bird nest (empty):baja,0.0237,0.7869,7.8456,48
+Dragonfire ward:baja + Ring of suffering:baja,Amulet of torture:baja,0.0237,0.7869,7.8456,48
+Pegasian boots:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0237,0.7869,7.8456,48
+Dragon hunter lance:baja + Kodai insignia:baja,Kodai wand:baja,0.0237,0.7869,7.8456,48
+Bandos chestplate:baja + Dragon claws:baja,Bandos tassets:baja,0.0217,0.7857,7.8339,44
+Justiciar faceguard:baja + Ring of suffering:baja,Justiciar armour set:baja,0.0217,0.7857,7.8339,44
+Amulet of torture:baja + Sanguinesti staff (uncharged):baja,Ring of suffering:baja,0.0217,0.7857,7.8339,44
+Sanguinesti staff (uncharged):baja + Tormented bracelet:baja,Ring of suffering:baja,0.0217,0.7857,7.8339,44
+Armadyl chestplate:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0217,0.7857,7.8339,44
+Toadflax potion (unf):baja + Toadflax:baja,Grimy toadflax:baja,0.0375,0.7835,7.8119,76
+Justiciar armour set:baja + Ring of suffering:baja,Amulet of torture:baja,0.0232,0.7833,7.8102,47
+Hydra's claw:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0232,0.7833,7.8102,47
+Inquisitor's hauberk:baja + Inquisitor's mace:baja,Inquisitor's plateskirt:baja,0.0321,0.7831,7.8082,65
+Primordial crystal:sube,Primordial boots:sube,0.0781,0.7822,7.7987,158
+Armadyl crossbow:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0212,0.7818,7.7951,43
+Bandos chestplate:baja + Zenyte shard:baja,Tormented bracelet:baja,0.0212,0.7818,7.7951,43
+Justiciar chestguard:baja + Saradomin godsword:baja,Justiciar armour set:baja,0.0212,0.7818,7.7951,43
+Amulet of torture:baja + Zamorakian spear:baja,Zamorakian hasta:baja,0.0212,0.7818,7.7951,43
+Ring of suffering:baja + Zamorakian hasta:baja,Zenyte shard:baja,0.0208,0.7778,7.7932,42
+Armadyl crossbow:baja + Justiciar faceguard:baja,Justiciar armour set:baja,0.0247,0.7813,7.7894,50
+Bandos godsword:baja + Justiciar armour set:baja,Justiciar faceguard:baja,0.0227,0.7797,7.7736,46
+Bandos chestplate:baja + Tormented bracelet:baja,Bandos tassets:baja,0.0227,0.7797,7.7736,46
+Ahrim's armour set:baja + Ahrim's robeskirt:baja,Ahrim's robetop:baja,0.0366,0.7789,7.7665,74
+Bandos tassets:sube + Basilisk jaw:sube,Bandos chestplate:sube,0.0208,0.7778,7.7548,42
+Dragon claws:baja + Ranger boots:baja,Pegasian boots:baja,0.0242,0.7778,7.7548,49
+Bandos hilt:baja + Zenyte shard:baja,Ring of suffering:baja,0.0208,0.7778,7.7548,42
+Ring of suffering:baja + Zamorakian hasta:baja,Amulet of torture:baja,0.0208,0.7778,7.7548,42
+Ring of suffering:baja + Zamorakian hasta:baja,Necklace of anguish:baja,0.0208,0.7778,7.7548,42
+Dragon hunter crossbow:baja + Saradomin godsword:baja,Dragon hunter lance:baja,0.0257,0.7761,7.7383,52
+Justiciar armour set:baja + Tormented bracelet:baja,Ring of suffering:baja,0.0222,0.7759,7.7357,45
+Dragon claws:baja + Necklace of anguish:baja,Tormented bracelet:baja,0.0222,0.7759,7.7357,45
+Bandos tassets:baja + Primordial crystal:baja,Primordial boots:baja,0.0222,0.7759,7.7357,45
+Dragon hunter lance:baja + Dragonfire ward:baja,Dragon hunter crossbow:baja,0.0222,0.7759,7.7357,45
+Bandos godsword:baja + Ring of suffering:baja,Amulet of torture:baja,0.0272,0.7746,7.7236,55
+Justiciar legguards:baja + Necklace of anguish:baja,Justiciar armour set:baja,0.0203,0.7736,7.713,41
+Armadyl chestplate:baja + Bandos chestplate:baja,Bandos tassets:baja,0.0203,0.7736,7.713,41
+Ancestral robe top:baja + Ranger boots:baja,Pegasian boots:baja,0.0203,0.7736,7.713,41
+Ancestral robe bottom:baja + Pegasian boots:baja,Ancestral robe top:baja,0.0203,0.7736,7.713,41
+Ancestral hat:baja + Ancestral robe top:baja,Ancestral robe bottom:baja,0.0252,0.7727,7.7044,51
+Justiciar faceguard:baja + Necklace of anguish:baja,Justiciar armour set:baja,0.0217,0.7719,7.6965,44
+Basilisk jaw:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0217,0.7719,7.6965,44
+Ahrim's robetop:baja + Ring of suffering:baja,Amulet of torture:baja,0.0217,0.7719,7.6965,44
+Ancestral robes set:baja + Bandos chestplate:baja,Bandos tassets:baja,0.0217,0.7719,7.6965,44
+Amulet of torture:sube + Primordial crystal:sube,Ring of suffering:sube,0.0217,0.7719,7.6965,44
+Dragon hunter lance:sube,Hydra's claw:sube,0.0751,0.7488,7.6929,152
+Crushed nest:sube + Toadflax:sube,Grimy toadflax:sube,0.0232,0.7705,7.6821,47
+Bird nest (empty):sube + Grimy toadflax:sube,Toadflax:sube,0.0232,0.7705,7.6821,47
+Dragonfire ward:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0232,0.7705,7.6821,47
+Amulet of torture:baja + Armadyl crossbow:baja,Necklace of anguish:baja,0.0232,0.7705,7.6821,47
+Bandos chestplate:baja + Primordial boots:baja,Bandos tassets:baja,0.0232,0.7705,7.6821,47
+Serpentine helm (uncharged):sube + Uncharged toxic trident:sube,Zulrah's scales:sube,0.0282,0.7703,7.6799,57
+Bandos tassets:baja + Tormented bracelet:baja,Necklace of anguish:baja,0.0247,0.7692,7.6696,50
+Dragon hunter crossbow:baja + Saradomin godsword:baja,Hydra's claw:baja,0.0247,0.7463,7.6672,50
+Bandos tassets:baja + Basilisk jaw:baja,Bandos chestplate:baja,0.0212,0.7679,7.6559,43
+Armadyl chestplate:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0212,0.7679,7.6559,43
+Ancestral robe top:baja + Kodai wand:baja,Ancestral robe bottom:baja,0.0212,0.7679,7.6559,43
+Primordial crystal:sube + Tormented bracelet:sube,Amulet of torture:sube,0.0212,0.7679,7.6559,43
+Ancestral robe top:baja + Saradomin godsword:baja,Ancestral robe bottom:baja,0.0208,0.7636,7.6138,42
+Ahrim's robetop:baja + Zenyte shard:baja,Ring of suffering:baja,0.0208,0.7636,7.6138,42
+Amulet of torture:baja,Necklace of anguish:baja,0.0766,0.7635,7.6129,155
+Zenyte shard:baja,Necklace of anguish:baja,0.0761,0.7624,7.6012,154
+Blade of Saeldor (inactive):baja + Crystal armour seed:baja,Enhanced crystal weapon seed:baja,0.0227,0.7188,7.5768,46
+Twisted buckler:baja + Zenyte shard:baja,Ring of suffering:baja,0.0203,0.7593,7.5702,41
+Ahrim's armour set:baja + Zenyte shard:baja,Ring of suffering:baja,0.0203,0.7593,7.5702,41
+Bandos chestplate:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0217,0.7586,7.5638,44
+Kodai wand:baja + Ranger boots:baja,Pegasian boots:baja,0.0217,0.7586,7.5638,44
+Basilisk jaw:baja + Ring of suffering:baja,Zenyte shard:baja,0.0212,0.7544,7.5588,43
+Bandos tassets:baja + Dragon hunter crossbow:baja,Bandos chestplate:baja,0.0232,0.7581,7.5582,47
+Ancestral robe bottom:baja + Armadyl chestplate:baja,Ancestral robe top:baja,0.0232,0.7581,7.5582,47
+Armadyl chainskirt:baja + Ranger boots:baja,Pegasian boots:baja,0.0232,0.7581,7.5582,47
+Dragon hunter crossbow:baja + Spectral spirit shield:baja,Dragon hunter lance:baja,0.0232,0.7581,7.5582,47
+Zenyte shard:sube,Necklace of anguish:sube,0.0756,0.7574,7.5519,153
+Serpentine helm (uncharged):baja + Toxic blowpipe (empty):baja,Zulrah's scales:baja,0.0306,0.7561,7.5386,62
+Bird nest (empty):baja + Toadflax potion (unf):baja,Crushed nest:baja,0.0212,0.7544,7.5216,43
+Amulet of torture:baja + Dragon hunter crossbow:baja,Kodai wand:baja,0.0212,0.7544,7.5216,43
+Ranger boots:baja + Saradomin godsword:baja,Pegasian boots:baja,0.0212,0.7544,7.5216,43
+Armadyl chestplate:baja + Justiciar chestguard:baja,Justiciar armour set:baja,0.0212,0.7544,7.5216,43
+Ancestral robe top:baja,Ancestral robes set:baja,0.0756,0.7537,7.5147,153
+Inquisitor's great helm:baja + Inquisitor's hauberk:baja,Inquisitor's plateskirt:baja,0.0301,0.7531,7.5086,61
+Magic sapling:baja + Yew sapling:baja,Magic seed:baja,0.0237,0.75,7.4778,48
+Justiciar faceguard:baja + Saradomin godsword:baja,Justiciar armour set:baja,0.0237,0.75,7.4778,48
+Justiciar faceguard:baja + Ring of suffering:baja,Tormented bracelet:baja,0.0208,0.75,7.4778,42
+Inquisitor's great helm:sube + Inquisitor's hauberk:sube,Inquisitor's plateskirt:sube,0.0252,0.75,7.4778,51
+Justiciar chestguard:baja + Kodai wand:baja,Justiciar armour set:baja,0.0208,0.75,7.4778,42
+Primordial crystal:sube + Tormented bracelet:sube,Ring of suffering:sube,0.0208,0.75,7.4778,42
+Masori chaps (f):baja,Masori body:baja,0.041,0.5533,7.4663,83
+Tormented bracelet:baja,Necklace of anguish:baja,0.0751,0.7488,7.4656,152
+Primordial crystal:baja,Primordial boots:baja,0.0746,0.7475,7.4532,151
+Justiciar armour set:baja + Zenyte shard:baja,Ring of suffering:baja,0.0217,0.7458,7.4356,44
+Ancestral robe top:baja + Twisted bow:baja,Ancestral robe bottom:baja,0.0217,0.7458,7.4356,44
+Bandos chestplate:baja + Hydra's claw:baja,Dragon hunter crossbow:baja,0.0203,0.7455,7.4325,41
+Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.0746,0.7438,7.4164,151
+Torva platelegs (damaged):baja,Torva platebody:baja,0.041,0.6336,7.4126,83
+Amulet of torture:baja + Dragon hunter crossbow:baja,Hydra's claw:baja,0.0203,0.7193,7.3902,41
+Dragon hunter lance:baja,Hydra's claw:baja,0.0721,0.7192,7.3893,146
+Crystal armour seed:sube + Enhanced crystal weapon seed:sube,Bow of Faerdhinen (inactive):sube,0.0208,0.7,7.3792,42
+Masori body:sube,Masori armour set (f):sube,0.0405,0.5467,7.3764,82
+Snapdragon:sube,Grimy snapdragon:sube,0.0741,0.7389,7.3673,150
+Necklace of anguish:sube,Amulet of torture:sube,0.0741,0.7389,7.3673,150
+Dragonfire ward:baja + Hydra's claw:baja,Dragon hunter crossbow:baja,0.0237,0.7385,7.3628,48
+Bandos tassets:baja + Imbued heart:baja,Bandos chestplate:baja,0.0208,0.7368,7.3466,42
+Hydra's claw:baja + Pegasian boots:baja,Dragon hunter crossbow:baja,0.0208,0.7368,7.3466,42
+Armadyl crossbow:baja + Armadyl helmet:baja,Armadyl chainskirt:baja,0.0208,0.7368,7.3466,42
+Bandos chestplate:baja + Dragon warhammer:baja,Bandos tassets:baja,0.0208,0.7368,7.3466,42
+Amulet of torture:baja,Tormented bracelet:baja,0.0736,0.734,7.3182,149
+Bandos chestplate:baja + Necklace of anguish:baja,Bandos tassets:baja,0.0217,0.7333,7.3117,44
+Dragon hunter crossbow:baja + Necklace of anguish:baja,Dragon hunter lance:baja,0.0217,0.7333,7.3117,44
+Bandos chestplate:sube + Primordial crystal:sube,Bandos tassets:sube,0.0217,0.7333,7.3117,44
+Zenyte shard:sube,Tormented bracelet:sube,0.0731,0.7327,7.3051,148
+Hydra's claw:baja + Ranger boots:baja,Pegasian boots:baja,0.0203,0.7321,7.2998,41
+Ancestral robe top:baja + Dragon warhammer:baja,Ancestral robe bottom:baja,0.0203,0.7321,7.2998,41
+Bandos tassets:baja + Kodai wand:baja,Bandos chestplate:baja,0.0203,0.7321,7.2998,41
+Dragon hunter crossbow:baja + Spectral spirit shield:baja,Hydra's claw:baja,0.0217,0.7097,7.2913,44
+Dragon hunter crossbow:baja + Ghrazi rapier:baja,Dragon hunter lance:baja,0.0227,0.7302,7.28,46
+Dragon hunter crossbow:baja + Ring of suffering:baja,Dragon hunter lance:baja,0.0212,0.7288,7.2666,43
+Necklace of anguish:sube + Primordial crystal:sube,Ring of suffering:sube,0.0212,0.7288,7.2666,43
+Ancestral robe top:baja + Dragon hunter crossbow:baja,Ancestral robe bottom:baja,0.0222,0.7258,7.2366,45
+Bandos godsword:baja + Dragon hunter lance:baja,Dragon hunter crossbow:baja,0.0247,0.7246,7.225,50
+Hydra's claw:baja + Imbued heart:baja,Dragon hunter crossbow:baja,0.0208,0.7241,7.22,42
+Ancestral robe bottom:baja + Armadyl chainskirt:baja,Ancestral robe top:baja,0.0208,0.7241,7.22,42
+Bandos tassets:baja + Ring of suffering:baja,Bandos chestplate:baja,0.0208,0.7241,7.22,42
+Ring of suffering:baja,Necklace of anguish:baja,0.0726,0.7241,7.22,147
+Bandos tassets:baja + Primordial crystal:baja,Bandos chestplate:baja,0.0208,0.7241,7.22,42
+Bandos tassets:baja + Dragon hunter lance:baja,Bandos chestplate:baja,0.0208,0.7241,7.22,42
+Ancestral robe bottom:baja + Dragon hunter lance:baja,Ancestral robe top:baja,0.0208,0.7241,7.22,42
+Zenyte shard:sube,Amulet of torture:sube,0.0721,0.7228,7.2064,146
+Masori mask:baja,Masori mask (f):baja,0.0395,0.5333,7.1964,80
+Masori mask:sube,Masori mask (f):sube,0.0395,0.5333,7.1964,80
+Toxic blowpipe (empty):baja + Uncharged toxic trident:baja,Serpentine helm (uncharged):baja,0.0242,0.7206,7.1846,49
+Amulet of torture:baja + Bandos tassets:baja,Bandos chestplate:baja,0.0242,0.7206,7.1846,49
+Necklace of anguish:sube,Tormented bracelet:sube,0.0721,0.7192,7.1709,146
+Arcane sigil:sube,Arcane spirit shield:sube,0.0682,0.7188,7.1663,138
+Zenyte shard:baja,Amulet of torture:baja,0.0716,0.7178,7.157,145
+Bandos godsword:baja + Dragon hunter crossbow:baja,Hydra's claw:baja,0.0237,0.6957,7.1472,48
+Amulet of torture:baja + Zamorakian hasta:baja,Dragon hunter lance:baja,0.0212,0.7167,7.1455,43
+Dragon hunter crossbow:baja + Kodai insignia:baja,Dragon hunter lance:baja,0.0212,0.7167,7.1455,43
+Masori chaps:baja,Masori body (f):baja,0.039,0.5267,7.1065,79
+Dragon hunter crossbow:baja + Ring of suffering:baja,Kodai wand:baja,0.0208,0.7119,7.0976,42
+Bandos chestplate:baja + Dragon hunter lance:baja,Dragon hunter crossbow:baja,0.0208,0.7119,7.0976,42
+Dragon hunter crossbow:baja + Spectral spirit shield:baja,Kodai wand:baja,0.0217,0.7097,7.0758,44
+Ancestral robes set:sube,Ancestral robe bottom:sube,0.0711,0.7094,7.0726,144
+Super restore(3):sube,Super restore(4):sube,0.0711,0.7094,7.0726,144
+Tormented bracelet:baja,Zenyte shard:baja,0.0707,0.7044,7.0583,143
+Ancestral robe bottom:baja + Arcane spirit shield:baja,Ancestral robe top:baja,0.0203,0.7069,7.0481,41
+Imbued heart:baja + Kodai wand:baja,Dragon hunter crossbow:baja,0.0203,0.7069,7.0481,41
+Armadyl chainskirt:baja + Bandos godsword:baja,Armadyl crossbow:baja,0.0212,0.7049,7.0283,43
+Serpentine helm (uncharged):sube + Toxic blowpipe (empty):sube,Zulrah's scales:sube,0.0212,0.7049,7.0283,43
+Ancestral robe top:sube,Ancestral robes set:sube,0.0707,0.7044,7.0235,143
+Dragon hunter crossbow:baja + Necklace of anguish:baja,Hydra's claw:baja,0.0203,0.6833,7.0206,41
+Dragon hunter crossbow:baja + Kodai insignia:baja,Hydra's claw:baja,0.0203,0.6833,7.0206,41
+Zenyte shard:sube,Ring of suffering:sube,0.0702,0.703,7.0089,142
+Kodai wand:baja + Saradomin godsword:baja,Hydra's claw:baja,0.0222,0.6818,7.0051,45
+Dragon hunter crossbow:baja + Kodai wand:baja,Hydra's claw:baja,0.0242,0.6806,6.9921,49
+Hydra's claw:baja + Sanguinesti staff (uncharged):baja,Dragon hunter crossbow:baja,0.0208,0.7,6.9793,42
+Dharok's greataxe 0:baja + Dharok's platelegs 0:baja,Dharok's armour set:baja,0.0208,0.7,6.9793,42
+Amulet of torture:baja + Kodai wand:baja,Dragon hunter lance:baja,0.0208,0.7,6.9793,42
+Dragon hunter lance:baja + Imbued heart:baja,Dragon hunter crossbow:baja,0.0208,0.7,6.9793,42
+Dragon hunter lance:baja + Pegasian boots:baja,Dragon hunter crossbow:baja,0.0208,0.7,6.9793,42
+Magic seed:sube,Magic sapling:sube,0.0702,0.6995,6.9744,142
+Ancestral robes set:baja + Saradomin godsword:baja,Dragon hunter crossbow:baja,0.0217,0.6984,6.9635,44
+Dharok's armour set:sube + Dharok's greataxe 0:sube,Dharok's greataxe:sube,0.0262,0.6974,6.9531,53
+Dragon hunter lance:baja + Sanguinesti staff (uncharged):baja,Dragon hunter crossbow:baja,0.0227,0.697,6.9491,46
+Bandos godsword:sube,Bandos hilt:sube,0.0608,0.6059,6.9286,123
+Inquisitor's great helm:sube + Inquisitor's mace:sube,Inquisitor's armour set:sube,0.0203,0.6949,6.9286,41
+Bird nest (empty):sube + Toadflax potion (unf):sube,Toadflax:sube,0.0203,0.6949,6.9286,41
+Dragonfire ward:baja + Spectral spirit shield:baja,Dragon hunter crossbow:baja,0.0203,0.6949,6.9286,41
+Pegasian boots:baja + Saradomin godsword:baja,Amulet of torture:baja,0.0203,0.6949,6.9286,41
+Masori body (f):sube,Masori chaps (f):sube,0.038,0.5133,6.9266,77
+Armadyl chestplate:baja,Armadyl chainskirt:baja,0.0697,0.6946,6.9253,141
+Ancestral robes set:baja,Ancestral robe bottom:baja,0.0697,0.6946,6.9253,141
+Necklace of anguish:sube,Ring of suffering:sube,0.0697,0.6946,6.9253,141
+Dragon hunter crossbow:baja + Kodai wand:baja,Dragon hunter lance:baja,0.0247,0.6944,6.9239,50
+Blade of Saeldor (inactive):baja + Crystal armour seed:baja,Bow of Faerdhinen (inactive):baja,0.0208,0.6563,6.918,42
+Dragon hunter crossbow:baja + Spectral spirit shield:baja,Bandos godsword:baja,0.0212,0.6935,6.915,43
+Inquisitor's great helm:baja + Inquisitor's mace:baja,Inquisitor's plateskirt:baja,0.0267,0.6923,6.9026,54
+Bird nest (empty):sube,Crushed nest:sube,0.0692,0.6897,6.8762,140
+Webweaver bow (u):sube,Craw's bow (u):sube,0.0459,0.6889,6.8685,93
+Crushed nest:sube + Toadflax:sube,Toadflax potion (unf):sube,0.0208,0.6885,6.8649,42
+Primordial boots:baja + Ranger boots:baja,Pegasian boots:baja,0.0227,0.6866,6.8454,46
+Armadyl chainskirt:sube,Armadyl chestplate:sube,0.0687,0.6847,6.8271,139
+Imbued heart:baja + Sanguinesti staff (uncharged):baja,Ancestral robes set:baja,0.0203,0.6833,6.8131,41
+Necklace of anguish:baja + Zamorakian hasta:baja,Dragon hunter lance:baja,0.0203,0.6833,6.8131,41
+Necklace of anguish:baja + Primordial boots:baja,Pegasian boots:baja,0.0203,0.6833,6.8131,41
+Armadyl chainskirt:baja + Imbued heart:baja,Dragon hunter crossbow:baja,0.0203,0.6833,6.8131,41
+Dragon hunter crossbow:baja + Necklace of anguish:baja,Pegasian boots:baja,0.0203,0.6833,6.8131,41
+Dragon hunter crossbow:baja + Necklace of anguish:baja,Spectral spirit shield:baja,0.0203,0.6833,6.8131,41
+Kodai wand:baja + Spectral spirit shield:baja,Hydra's claw:baja,0.0212,0.6615,6.7967,43
+Bandos godsword:baja + Saradomin godsword:baja,Hydra's claw:baja,0.0203,0.6613,6.7942,41
+Bandos godsword:baja + Kodai wand:baja,Hydra's claw:baja,0.0203,0.6613,6.7942,41
+Ring of suffering:sube,Tormented bracelet:sube,0.0682,0.6798,6.7779,138
+Ranger boots:sube,Pegasian boots:sube,0.0682,0.6798,6.7779,138
+Ancestral robe top:baja + Dragon hunter crossbow:baja,Sanguinesti staff (uncharged):baja,0.0208,0.6774,6.7542,42
+Enhanced crystal weapon seed:sube,Bow of Faerdhinen (inactive):sube,0.0608,0.6406,6.7533,123
+Enhanced crystal weapon seed:baja,Bow of Faerdhinen (inactive):baja,0.0608,0.6406,6.7533,123
+Dragonfire ward:baja + Kodai wand:baja,Hydra's claw:baja,0.0208,0.6563,6.7424,42
+Inquisitor's hauberk:baja,Inquisitor's armour set:baja,0.0677,0.6749,6.7288,137
+Snapdragon potion (unf):baja,Snapdragon:baja,0.0677,0.6749,6.7288,137
+Inquisitor's armour set:sube,Inquisitor's plateskirt:sube,0.0677,0.6749,6.7288,137
+Grimy snapdragon:baja,Snapdragon:baja,0.0677,0.6749,6.7288,137
+Armadyl chestplate:baja + Bandos godsword:baja,Pegasian boots:baja,0.0203,0.6721,6.7014,41
+Bandos tassets:baja + Primordial boots:baja,Dragon claws:baja,0.0212,0.6719,6.6989,43
+Snapdragon:sube,Snapdragon potion (unf):sube,0.0672,0.67,6.6797,136
+Toadflax:sube,Grimy toadflax:sube,0.0672,0.67,6.6797,136
+Ring of suffering:baja,Tormented bracelet:baja,0.0672,0.67,6.6797,136
+Ring of suffering:baja,Amulet of torture:baja,0.0672,0.67,6.6797,136
+Inquisitor's great helm:baja + Inquisitor's mace:baja,Inquisitor's hauberk:baja,0.0257,0.6667,6.647,52
+Kodai wand:baja + Saradomin godsword:baja,Dragon hunter crossbow:baja,0.0217,0.6667,6.647,44
+Kodai wand:baja + Saradomin godsword:baja,Dragon hunter lance:baja,0.0217,0.6667,6.647,44
+Grimy ranarr weed:sube,Ranarr weed:sube,0.0667,0.665,6.6306,135
+Amulet of torture:sube,Tormented bracelet:sube,0.0667,0.665,6.6306,135
+Torva platelegs:baja,Torva platebody:baja,0.0484,0.5665,6.6274,98
+Dharok's armour set:baja + Dharok's greataxe:baja,Dharok's greataxe 0:baja,0.0242,0.6282,6.6223,49
+Kodai wand:baja + Spectral spirit shield:baja,Dragon hunter lance:baja,0.0212,0.6615,6.5958,43
+Arcane spirit shield:baja,Arcane sigil:baja,0.0627,0.6256,6.595,127
+Armadyl chainskirt:baja + Dragon claws:baja,Armadyl crossbow:baja,0.0203,0.6613,6.5934,41
+Imbued heart:baja + Saradomin godsword:baja,Dragon hunter crossbow:baja,0.0203,0.6613,6.5934,41
+Bandos godsword:baja + Kodai wand:baja,Dragon hunter crossbow:baja,0.0203,0.6613,6.5934,41
+Bandos godsword:baja + Saradomin godsword:baja,Dragon hunter crossbow:baja,0.0203,0.6613,6.5934,41
+Bandos godsword:baja + Kodai wand:baja,Dragon hunter lance:baja,0.0203,0.6613,6.5934,41
+Saradomin godsword:baja + Tormented bracelet:baja,Dragon hunter lance:baja,0.0203,0.6613,6.5934,41
+Inquisitor's armour set:sube,Inquisitor's hauberk:sube,0.0662,0.6601,6.5815,134
+Ancestral robes set:baja + Hydra's claw:baja,Dragon hunter crossbow:baja,0.0217,0.6567,6.5478,44
+Armadyl chainskirt:baja + Pegasian boots:baja,Armadyl crossbow:baja,0.0208,0.6563,6.5431,42
+Bandos godsword:baja + Spectral spirit shield:baja,Dragon hunter lance:baja,0.0208,0.6563,6.5431,42
+Torva platebody (damaged):baja,Torva platelegs:baja,0.0351,0.5591,6.5406,71
+Amulet of torture:sube,Ring of suffering:sube,0.0657,0.6552,6.5324,133
+Torva platebody (damaged):sube,Torva platelegs:sube,0.0351,0.5547,6.4895,71
+Dragon hunter crossbow:baja + Dragon warhammer:baja,Dragon hunter lance:baja,0.0203,0.6508,6.4887,41
+Armadyl chainskirt:baja + Dragon hunter crossbow:baja,Ancestral robes set:baja,0.0203,0.6508,6.4887,41
+Armadyl chestplate:baja + Twisted buckler:baja,Armadyl crossbow:baja,0.0203,0.6508,6.4887,41
+Crushed nest:sube + Toadflax potion (unf):sube,Grimy toadflax:sube,0.0208,0.6462,6.4424,42
+Magic seed:baja,Magic sapling:baja,0.0647,0.6453,6.4341,131
+Bandos godsword:baja + Pegasian boots:baja,Dragon hunter crossbow:baja,0.0212,0.6418,6.3989,43
+Dragon hunter crossbow:baja + Sanguinesti staff (uncharged):baja,Ancestral robes set:baja,0.0212,0.6418,6.3989,43
+Dragonfire ward:baja + Kodai wand:baja,Dragon hunter crossbow:baja,0.0203,0.6406,6.3873,41
+Saturated heart:sube,Imbued heart:sube,0.043,0.6397,6.3782,87
+Bandos godsword:baja,Bandos hilt:baja,0.0558,0.5567,6.3653,113
+Kodai wand:baja,Kodai insignia:baja,0.0529,0.5271,6.3502,107
+Dragon hunter lance:baja + Tormented bracelet:baja,Bandos godsword:baja,0.0208,0.6364,6.3448,42
+Ancestral robes set:baja + Dragon hunter lance:baja,Dragon hunter crossbow:baja,0.0208,0.6364,6.3448,42
+Zenyte shard:baja,Ring of suffering:baja,0.0632,0.6337,6.3179,128
+Saturated heart:baja,Imbued heart:baja,0.0425,0.6324,6.3048,86
+Torva platelegs:sube,Torva platebody:sube,0.0459,0.5376,6.2893,93
+Hydra's claw:baja + Spectral spirit shield:baja,Saradomin godsword:baja,0.0203,0.6308,6.289,41
+Armadyl chainskirt:baja + Twisted buckler:baja,Armadyl crossbow:baja,0.0203,0.6308,6.289,41
+Armadyl chestplate:baja + Ranger boots:baja,Armadyl crossbow:baja,0.0203,0.6308,6.289,41
+Ranarr weed:baja,Grimy ranarr weed:baja,0.0632,0.6305,6.2868,128
+Bandos godsword:baja + Pegasian boots:baja,Necklace of anguish:baja,0.0208,0.6269,6.2501,42
+Bandos godsword:baja + Pegasian boots:baja,Amulet of torture:baja,0.0208,0.6269,6.2501,42
+Prayer potion(4):sube,Prayer potion(3):sube,0.0627,0.6256,6.2377,127
+Webweaver bow (u):baja,Craw's bow (u):baja,0.0415,0.6222,6.2038,84
+Necklace of anguish:baja + Saradomin godsword:baja,Dragon hunter lance:baja,0.0203,0.6212,6.1938,41
+Kodai insignia:sube,Kodai wand:sube,0.0514,0.619,6.1722,104
+Amulet of torture:baja + Saradomin godsword:baja,Dragon hunter lance:baja,0.0208,0.6176,6.1582,42
+Justiciar faceguard:baja + Justiciar legguards:baja,Justiciar chestguard:baja,0.0222,0.6164,6.1462,45
+Grimy toadflax:baja,Toadflax:baja,0.0618,0.6158,6.1394,125
+Armadyl crossbow:baja + Pegasian boots:baja,Armadyl chestplate:baja,0.0212,0.6143,6.1247,43
+Dragon hunter crossbow:baja + Imbued heart:baja,Ancestral robes set:baja,0.0203,0.6119,6.1013,41
+Dragon hunter lance:baja + Ring of suffering:baja,Bandos godsword:baja,0.0203,0.6119,6.1013,41
+Ursine chainmace (u):sube,Viggora's chainmace (u):sube,0.0405,0.6074,6.0561,82
+Justiciar chestguard:sube,Justiciar armour set:sube,0.0608,0.6059,6.0412,123
+Bandos tassets:baja,Bandos chestplate:baja,0.0608,0.6059,6.0412,123
+Snapdragon potion (unf):sube,Grimy snapdragon:sube,0.0603,0.601,5.9921,122
+Saradomin brew(3):sube,Saradomin brew(4):sube,0.0603,0.601,5.9921,122
+Torva platelegs (damaged):baja,Torva full helm:baja,0.0331,0.5115,5.9837,67
+Toadflax potion (unf):sube,Toadflax:sube,0.0598,0.5961,5.943,121
+Ranger boots:baja,Pegasian boots:baja,0.0598,0.5961,5.943,121
+Amulet of torture:baja + Dragon hunter lance:baja,Bandos godsword:baja,0.0203,0.5942,5.9245,41
+Ursine chainmace (u):baja,Viggora's chainmace (u):baja,0.0395,0.5926,5.9084,80
+Justiciar armour set:baja,Justiciar faceguard:baja,0.0593,0.5911,5.8939,120
+Dragon bolts:sube,Dragon bolts (unf):sube,0.0593,0.5911,5.8939,120
+Super restore(3):baja,Super restore(4):baja,0.0588,0.5862,5.8447,119
+Ranarr potion (unf):baja,Ranarr weed:baja,0.0588,0.5862,5.8447,119
+Smoke battlestaff:sube,Mystic smoke staff:sube,0.0588,0.5862,5.8447,119
+Bird nest (empty):baja,Crushed nest:baja,0.0583,0.5813,5.7956,118
+Justiciar armour set:baja,Justiciar chestguard:baja,0.0578,0.5764,5.7465,117
+Inquisitor's plateskirt:baja,Inquisitor's hauberk:baja,0.0573,0.5714,5.6974,116
+Ranarr potion (unf):sube,Ranarr weed:sube,0.0573,0.5714,5.6974,116
+Grimy snapdragon:baja,Snapdragon potion (unf):baja,0.0573,0.5714,5.6974,116
+Justiciar armour set:sube,Justiciar faceguard:sube,0.0573,0.5714,5.6974,116
+Ancient totem:baja,Ancient emblem:baja,0.0395,0.5,5.5301,80
+Dragon bolts:baja,Dragon bolts (unf):baja,0.0553,0.5517,5.5009,112
+Ancestral robe top:baja,Ancestral robe bottom:baja,0.0553,0.5517,5.5009,112
+Serpentine helm (uncharged):baja,Zulrah's scales:baja,0.0548,0.5468,5.4518,111
+Dragon bolts:sube,Ruby dragon bolts:sube,0.0548,0.5468,5.4518,111
+Bandos chestplate:sube,Bandos tassets:sube,0.0543,0.5419,5.4027,110
+Inquisitor's great helm:baja,Inquisitor's armour set:baja,0.0543,0.5419,5.4027,110
+Blade of Saeldor (inactive):sube,Enhanced crystal weapon seed:sube,0.0509,0.5099,5.3752,103
+Inquisitor's plateskirt:sube,Inquisitor's hauberk:sube,0.0539,0.5369,5.3536,109
+Prayer potion(3):baja,Prayer potion(4):baja,0.0539,0.5369,5.3536,109
+Ahrim's robetop:sube,Ahrim's armour set:sube,0.0534,0.532,5.3045,108
+Zamorakian hasta:sube,Zamorakian spear:sube,0.0534,0.532,5.3045,108
+Justiciar armour set:sube,Justiciar legguards:sube,0.0534,0.532,5.3045,108
+Ahrim's robetop:baja,Ahrim's armour set:baja,0.0529,0.5271,5.2554,107
+Justiciar armour set:baja,Justiciar legguards:baja,0.0529,0.5271,5.2554,107
+Toadflax potion (unf):sube,Grimy toadflax:sube,0.0529,0.5271,5.2554,107
+Torstol:sube,Grimy torstol:sube,0.0529,0.5271,5.2554,107
+Serpentine helm (uncharged):sube,Zulrah's scales:sube,0.0524,0.5222,5.2062,106
+Saradomin brew(3):baja,Saradomin brew(4):baja,0.0519,0.5172,5.1571,105
+Zamorakian hasta:baja,Zamorakian spear:baja,0.0519,0.5172,5.1571,105
+Ancestral robe top:sube,Ancestral robe bottom:sube,0.0514,0.5123,5.108,104
+Ruby dragon bolts:sube,Ruby dragon bolts (e):sube,0.0514,0.5123,5.108,104
+Inquisitor's armour set:sube,Inquisitor's great helm:sube,0.0509,0.5074,5.0589,103
+Uncharged toxic trident:baja,Zulrah's scales:baja,0.0504,0.5025,5.0098,102
+Ahrim's robeskirt:sube,Ahrim's armour set:sube,0.0504,0.5025,5.0098,102
+Grimy avantoe:sube,Avantoe potion (unf):sube,0.0504,0.5025,5.0098,102
+Ranarr potion (unf):baja,Grimy ranarr weed:baja,0.0504,0.5025,5.0098,102
