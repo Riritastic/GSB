@@ -1,0 +1,10 @@
+duckdb>=1.0
+pandas>=2.0
+numpy
+matplotlib
+pyarrow
+jupyterlab
+ipykernel
+kagglehub
+
+mlxtend

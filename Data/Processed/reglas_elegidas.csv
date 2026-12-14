@@ -1,0 +1,167 @@
+antecedente,consecuente,soporte,confianza,lift,dias
+Primordial crystal:sube,Primordial boots:sube,0.0232,0.8868,30.946,47
+Amulet of torture:baja + Ring of suffering:baja,Necklace of anguish:baja,0.0203,0.9318,29.4688,41
+Ring of suffering:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0222,0.9184,29.0434,45
+Armadyl chestplate:baja,Armadyl chainskirt:baja,0.0222,0.8491,26.8514,45
+Ancestral robes set:baja,Ancestral robe top:baja,0.0203,0.8039,26.2441,41
+Tormented bracelet:baja,Amulet of torture:baja,0.0212,0.7818,25.941,43
+Amulet of torture:baja + Zenyte shard:baja,Necklace of anguish:baja,0.0203,0.7736,24.4646,41
+Masori body:baja + Masori chaps:baja,Masori chaps (f):baja,0.0203,0.6721,24.2927,41
+Necklace of anguish:baja,Amulet of torture:baja,0.0227,0.7188,23.8484,46
+Necklace of anguish:baja,Ring of suffering:baja,0.0247,0.7813,23.2537,50
+Armadyl chainskirt:sube,Armadyl chestplate:sube,0.0212,0.6143,23.0243,43
+Tormented bracelet:baja,Ring of suffering:baja,0.0208,0.7636,22.7294,42
+Amulet of torture:sube + Zenyte shard:sube,Necklace of anguish:sube,0.0212,0.7679,22.202,43
+Masori body (f):baja,Masori body:baja,0.0242,0.98,22.0391,49
+Arcane sigil:baja,Arcane spirit shield:baja,0.0232,0.6528,22.0204,47
+Zenyte shard:baja,Necklace of anguish:baja,0.0277,0.6829,21.5976,56
+Amulet of torture:baja,Ring of suffering:baja,0.0217,0.7213,21.4696,44
+Zenyte shard:baja,Amulet of torture:baja,0.0262,0.6463,21.4458,53
+Ring of suffering:sube + Tormented bracelet:sube,Necklace of anguish:sube,0.0203,0.7193,20.798,41
+Venator bow (uncharged):baja,Venator shard:baja,0.0331,0.8933,20.7828,67
+Dragon hunter lance:sube,Hydra's claw:sube,0.0257,0.8254,20.6247,52
+Ring of suffering:sube + Zenyte shard:sube,Necklace of anguish:sube,0.0242,0.7101,20.5333,49
+Ancestral robes set:sube,Ancestral robe top:sube,0.0227,0.7419,20.2929,46
+Hydra's claw:baja,Dragon hunter lance:baja,0.0232,0.5875,19.8183,47
+Tormented bracelet:sube + Zenyte shard:sube,Necklace of anguish:sube,0.0222,0.6716,19.42,45
+Zenyte shard:baja,Tormented bracelet:baja,0.0212,0.5244,19.2976,43
+Bandos godsword:baja,Bandos hilt:baja,0.0208,0.6885,19.0901,42
+Amulet of torture:sube,Necklace of anguish:sube,0.0227,0.6571,19.0008,46
+Burning claws:sube,Burning claw:sube,0.038,0.837,18.6154,77
+Ring of suffering:sube + Zenyte shard:sube,Tormented bracelet:sube,0.0247,0.7246,18.3333,50
+Venator bow (uncharged):sube,Venator shard:sube,0.042,0.8947,18.1095,85
+Ancestral robes set:sube,Ancestral robe bottom:sube,0.0217,0.7097,17.9548,44
+Ring of suffering:baja,Zenyte shard:baja,0.0242,0.7206,17.7862,49
+Masori chaps (f):sube,Masori chaps:sube,0.0203,0.9318,17.6262,41
+Ring of suffering:sube + Zenyte shard:sube,Amulet of torture:sube,0.0208,0.6087,17.6,42
+Bandos hilt:sube,Bandos godsword:sube,0.0277,0.7179,17.5076,56
+Enhanced crystal weapon seed:baja,Bow of Faerdhinen (inactive):baja,0.0252,0.6538,17.413,51
+Necklace of anguish:sube,Tormented bracelet:sube,0.0232,0.6714,16.9871,47
+Magic sapling:baja,Magic seed:baja,0.0257,0.7536,16.7619,52
+Masori chaps (f):baja,Masori body:baja,0.0203,0.7321,16.4651,41
+Masori chaps (f):baja,Masori chaps:baja,0.0262,0.9464,16.3724,53
+Magic seed:sube,Magic sapling:sube,0.0237,0.8,16.3556,48
+Burning claws:baja,Burning claw:baja,0.0435,0.8627,16.3196,88
+Justiciar faceguard:sube + Justiciar legguards:sube,Justiciar armour set:sube,0.0203,0.8542,15.8609,41
+Toadflax potion (unf):baja + Toadflax:baja,Grimy toadflax:baja,0.0217,0.8627,15.591,44
+Saradomin brew(3):sube,Saradomin brew(4):sube,0.0212,0.6515,15.5137,43
+Justiciar chestguard:sube + Justiciar faceguard:sube,Justiciar armour set:sube,0.0217,0.8302,15.4156,44
+Justiciar chestguard:sube + Justiciar legguards:sube,Justiciar armour set:sube,0.0222,0.8182,15.1927,45
+Arcane sigil:sube,Arcane spirit shield:sube,0.0242,0.5326,15.1831,49
+Amulet of torture:sube,Tormented bracelet:sube,0.0208,0.6,15.18,42
+Necklace of anguish:sube,Ring of suffering:sube,0.0257,0.7429,15.0354,52
+Necklace of anguish:sube,Zenyte shard:sube,0.0296,0.8571,14.7022,60
+Grimy toadflax:sube + Toadflax potion (unf):sube,Toadflax:sube,0.0287,0.8169,14.6319,58
+Goading potion(4):sube + Prayer regeneration potion(4):sube,Aldarium:sube,0.0227,0.807,14.4549,46
+Tormented bracelet:sube,Ring of suffering:sube,0.0282,0.7125,14.421,57
+Tormented bracelet:sube,Zenyte shard:sube,0.0331,0.8375,14.3653,67
+Dragon bolts (unf):sube,Dragon bolts:sube,0.0262,0.631,14.3488,53
+Inquisitor's mace:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.0277,0.9333,14.0975,56
+Inquisitor's great helm:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.0331,0.9178,13.863,67
+Ahrim's robeskirt:baja + Ahrim's robetop:baja,Ahrim's armour set:baja,0.0227,0.7302,13.8116,46
+Aldarium:baja + Goading potion(4):baja,Prayer regeneration potion(4):baja,0.0292,0.6782,13.726,59
+Amulet of torture:sube,Zenyte shard:sube,0.0277,0.8,13.722,56
+Dragon nails:baja,Dragon metal sheet:baja,0.0247,0.5882,13.5294,50
+Inquisitor's hauberk:baja + Inquisitor's mace:baja,Inquisitor's armour set:baja,0.0242,0.8909,13.4567,49
+Bow of Faerdhinen (inactive):sube,Enhanced crystal weapon seed:sube,0.0252,0.6538,13.3675,51
+Amulet of torture:sube,Ring of suffering:sube,0.0227,0.6571,13.3006,46
+Inquisitor's great helm:baja + Inquisitor's mace:baja,Inquisitor's armour set:baja,0.0217,0.88,13.2919,44
+Justiciar armour set:baja,Justiciar chestguard:baja,0.0217,0.7586,13.1235,44
+Inquisitor's great helm:baja + Inquisitor's hauberk:baja,Inquisitor's armour set:baja,0.0287,0.8657,13.0755,58
+Justiciar armour set:baja,Justiciar legguards:baja,0.0242,0.8448,12.6662,49
+Bow of Faerdhinen (inactive):baja,Blade of Saeldor (inactive):baja,0.0222,0.5921,12.615,45
+Inquisitor's hauberk:baja + Inquisitor's plateskirt:baja,Inquisitor's armour set:baja,0.039,0.8316,12.5606,79
+Virtus robe top:sube,Virtus robe bottom:sube,0.0208,0.5833,12.5603,42
+Chugging barrel (disassembled):baja + Goading potion(4):baja,Aldarium:baja,0.0212,0.86,12.5226,43
+Dragon bolts:baja,Dragon bolts (unf):baja,0.0232,0.5732,12.3415,47
+Justiciar armour set:baja,Justiciar faceguard:baja,0.0232,0.8103,11.9718,47
+Inquisitor's hauberk:sube + Inquisitor's plateskirt:sube,Inquisitor's armour set:sube,0.0479,0.9151,11.8728,97
+Ring of suffering:sube,Zenyte shard:sube,0.0341,0.69,11.8353,69
+Enhanced crystal weapon seed:baja,Blade of Saeldor (inactive):baja,0.0212,0.5513,11.7452,43
+Masori body:baja,Masori chaps:baja,0.0301,0.6778,11.725,61
+Accursed sceptre (au):sube + Fremennik kilt:baja,Accursed sceptre (u):sube,0.0203,0.9318,11.4303,41
+Inquisitor's great helm:sube + Inquisitor's plateskirt:sube,Inquisitor's armour set:sube,0.0326,0.88,11.4174,66
+Toadflax:baja,Grimy toadflax:baja,0.0311,0.63,11.385,63
+Inquisitor's great helm:sube + Inquisitor's hauberk:sube,Inquisitor's armour set:sube,0.0296,0.8571,11.1209,60
+Toadflax:sube,Grimy toadflax:sube,0.0405,0.7257,11.0432,82
+Webweaver bow (u):sube,Craw's bow (u):sube,0.0282,0.76,10.9874,57
+Inquisitor's mace:sube + Inquisitor's plateskirt:sube,Inquisitor's armour set:sube,0.0227,0.8364,10.8513,46
+Prayer regeneration potion(4):sube,Aldarium:sube,0.0301,0.604,10.8178,61
+Masori mask (f):baja,Masori mask:baja,0.0301,0.8472,10.585,61
+Aldarium:baja,Prayer regeneration potion(4):baja,0.0356,0.518,10.484,72
+Goading potion(4):baja,Prayer regeneration potion(4):baja,0.0346,0.5109,10.3416,70
+Inquisitor's hauberk:sube + Inquisitor's mace:sube,Inquisitor's armour set:sube,0.0212,0.7679,9.9625,43
+Ahrim's robetop:baja,Ahrim's armour set:baja,0.0321,0.5242,9.9156,65
+Goading potion(4):sube,Aldarium:sube,0.0341,0.552,9.8872,69
+Masori mask (f):sube,Masori mask:sube,0.0257,0.6933,9.8824,52
+Bow of Faerdhinen (inactive):sube,Blade of Saeldor (inactive):sube,0.0217,0.5641,9.8426,44
+Zulrah's scales:baja,Serpentine helm (uncharged):baja,0.0262,0.6235,9.7831,53
+Blue Moon armour set:sube,Blue Moon tassets:sube,0.0257,0.8,9.7542,52
+Inquisitor's hauberk:baja + Inquisitor's mace:baja,Inquisitor's plateskirt:baja,0.0232,0.8545,9.7169,47
+Sunfire fanatic chausses:sube + Sunfire fanatic cuirass:sube,Sunfire fanatic armour set:sube,0.0287,0.6744,9.681,58
+Echo crystal:sube + Sunfire fanatic cuirass:sube,Sunfire fanatic armour set:sube,0.0212,0.6719,9.6445,43
+Enhanced crystal weapon seed:sube,Blade of Saeldor (inactive):sube,0.0267,0.5455,9.5172,54
+Inquisitor's armour set:baja,Inquisitor's plateskirt:baja,0.0553,0.8358,9.5039,112
+Accursed sceptre (u):sube,Accursed sceptre (au):sube,0.0702,0.8606,9.4155,142
+Dragon bolts:sube,Ruby dragon bolts:sube,0.0237,0.5393,9.4103,48
+Dragon metal sheet:baja,Broken dragon hook:baja,0.0217,0.5,9.2844,44
+Aldarium:baja,Goading potion(4):baja,0.043,0.6259,9.2469,87
+Dragon bolts (unf):sube,Ruby dragon bolts:sube,0.0217,0.5238,9.1396,44
+Prayer regeneration potion(4):sube,Goading potion(4):sube,0.0282,0.5644,9.1381,57
+Grimy toadflax:baja,Toadflax potion (unf):baja,0.0287,0.5179,8.9585,58
+Justiciar armour set:sube,Justiciar chestguard:sube,0.0336,0.6239,8.8921,68
+Toadflax:baja,Toadflax potion (unf):baja,0.0252,0.51,8.8226,51
+Zulrah's scales:sube,Serpentine helm (uncharged):sube,0.0277,0.6667,8.8192,56
+Zulrah's scales:baja,Uncharged toxic trident:baja,0.0252,0.6,8.8,51
+Justiciar armour set:sube,Justiciar faceguard:sube,0.0375,0.6972,8.6051,76
+Ahrim's robeskirt:sube + Ahrim's robetop:sube,Ahrim's armour set:sube,0.0292,0.7375,8.5297,59
+Inquisitor's great helm:baja + Inquisitor's hauberk:baja,Inquisitor's plateskirt:baja,0.0247,0.7463,8.4857,50
+Inquisitor's hauberk:sube + Inquisitor's mace:sube,Inquisitor's plateskirt:sube,0.0222,0.8036,8.3837,45
+Zamorakian spear:sube,Zamorakian hasta:sube,0.0385,0.5778,8.2354,78
+Sunfire fanatic chausses:baja + Sunfire fanatic cuirass:baja,Sunfire fanatic armour set:baja,0.0346,0.6931,8.2033,70
+Inquisitor's armour set:baja,Inquisitor's hauberk:baja,0.0459,0.694,8.167,93
+Echo crystal:baja + Sunfire fanatic chausses:baja,Sunfire fanatic armour set:baja,0.0282,0.6786,8.0317,57
+Inquisitor's armour set:sube,Inquisitor's plateskirt:sube,0.0593,0.7692,8.0254,120
+Inquisitor's mace:baja,Inquisitor's armour set:baja,0.0311,0.525,7.9299,63
+Accursed sceptre (au):baja,Accursed sceptre (u):baja,0.0711,0.7273,7.7884,144
+Inquisitor's great helm:sube + Inquisitor's hauberk:sube,Inquisitor's plateskirt:sube,0.0257,0.7429,7.7502,52
+Ahrim's armour set:baja,Ahrim's robeskirt:baja,0.0301,0.5701,7.5912,61
+Toadflax:sube,Toadflax potion (unf):sube,0.0361,0.646,7.558,73
+Zamorakian hasta:baja,Zamorakian spear:baja,0.0351,0.582,7.5026,71
+Inquisitor's armour set:sube,Inquisitor's hauberk:sube,0.0568,0.7372,7.4977,115
+Justiciar armour set:sube,Justiciar legguards:sube,0.0321,0.5963,7.4504,65
+Echo crystal:baja + Sunfire fanatic cuirass:baja,Sunfire fanatic armour set:baja,0.0292,0.6277,7.4291,59
+Sunfire fanatic armour set:sube,Sunfire fanatic chausses:sube,0.0435,0.6241,7.3442,88
+Ruby dragon bolts:sube,Ruby dragon bolts (e):sube,0.0361,0.6293,7.2371,73
+Sunfire fanatic armour set:sube,Sunfire fanatic cuirass:sube,0.0445,0.6383,7.1377,90
+Masori body:baja,Masori mask:baja,0.0247,0.5556,6.941,50
+Zulrah's scales:sube,Uncharged toxic trident:sube,0.0257,0.619,6.7727,52
+Ahrim's robetop:baja,Ahrim's robeskirt:baja,0.0311,0.5081,6.7653,63
+Inquisitor's armour set:baja,Inquisitor's great helm:baja,0.0415,0.6269,6.7488,84
+Voidwaker:baja,Voidwaker gem:baja,0.0217,0.6567,6.7131,44
+Bow of Faerdhinen (inactive):baja,Crystal armour seed:baja,0.0203,0.5395,6.6175,41
+Inquisitor's plateskirt:baja,Inquisitor's hauberk:baja,0.0469,0.5337,6.2804,95
+Grimy toadflax:sube,Toadflax potion (unf):sube,0.0351,0.5338,6.2456,71
+Sunfire fanatic chausses:baja,Sunfire fanatic armour set:baja,0.0494,0.5181,6.1328,100
+Dragon bolts:sube,Ruby dragon bolts (e):sube,0.0232,0.5281,6.073,47
+Ahrim's robetop:sube,Ahrim's armour set:sube,0.0445,0.5233,6.0518,90
+Ursine chainmace (u):sube,Viggora's chainmace (u):sube,0.0445,0.6923,5.9882,90
+Blood Moon tassets:baja,Blue Moon tassets:baja,0.0301,0.5495,5.8851,61
+Ursine chainmace (u):baja,Viggora's chainmace (u):baja,0.0361,0.5935,5.8312,73
+Echo crystal:baja + Sunfire fanatic cuirass:baja,Sunfire fanatic chausses:baja,0.0257,0.5532,5.8013,52
+Sunfire fanatic armour set:baja,Sunfire fanatic cuirass:baja,0.0524,0.6199,5.729,106
+Inquisitor's mace:baja,Inquisitor's plateskirt:baja,0.0296,0.5,5.6854,60
+Sunfire fanatic chausses:sube,Sunfire fanatic cuirass:sube,0.0425,0.5,5.5912,86
+Inquisitor's plateskirt:sube,Inquisitor's hauberk:sube,0.0524,0.5464,5.5573,106
+Voidwaker:baja,Voidwaker hilt:baja,0.0252,0.7612,5.444,51
+Grimy kwuarm:sube,Kwuarm potion (unf):sube,0.043,0.5472,5.4288,87
+Grimy cadantine:sube,Cadantine potion (unf):sube,0.0385,0.5235,5.4058,78
+Smoke battlestaff:sube,Mystic smoke staff:sube,0.0652,0.6027,5.2811,132
+Inquisitor's armour set:sube,Inquisitor's great helm:sube,0.0445,0.5769,5.2363,90
+Dharok's armour set:sube,Dharok's greataxe:sube,0.0292,0.5673,5.126,59
+Toxic staff (uncharged):sube,Staff of the Dead:sube,0.0425,0.5931,5.0866,86
+Grimy avantoe:sube,Avantoe potion (unf):sube,0.042,0.5519,5.0779,85
+Ahrim's armour set:sube,Ahrim's robeskirt:sube,0.0514,0.5943,4.991,104
+Dharok's greataxe 0:sube,Dharok's greataxe:sube,0.043,0.5472,4.9441,87
+Sunfire fanatic chausses:baja,Sunfire fanatic cuirass:baja,0.0499,0.5233,4.8365,101
+Sunfire fanatic armour set:baja,Echo crystal:baja,0.0435,0.5146,4.1831,88

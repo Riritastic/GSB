@@ -1,0 +1,19 @@
+{
+  "universo": {
+    "n": 400,
+    "frac_obs_min": 0.9,
+    "criterio": "mayor gp mediano diario entre objetos comerciables"
+  },
+  "min_abs_pct": 0.5,
+  "A": {
+    "tipo": "fija",
+    "parametro": 3.0,
+    "medida": "absoluta"
+  },
+  "B": {
+    "tipo": "cuantil",
+    "parametro": 0.9,
+    "medida": "absoluta"
+  },
+  "dia_incompleto_bajo_pct": 90.0
+}

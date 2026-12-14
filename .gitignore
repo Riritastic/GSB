@@ -1,3 +1,9 @@
 # Datos originales descargables: conservar solo el README de procedencia.
 /Data/Raw/*
 !/Data/Raw/README.md
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+/Data/Processed/.duckdb_tmp/
